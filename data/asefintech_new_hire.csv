@@ -1,0 +1,1001 @@
+employee_id,hire_date,department,job_title,manager_id,onboarding_completion_pct,training_score,manager_check_in_count,days_to_first_task,peer_assigned,it_setup_delay_days,probation_outcome
+E00001,2/18/2023,Sales,Sales Development Rep,M020,62,45,2,25,Yes,7,Resigned
+E00002,6/28/2023,Data Analytics,BI Analyst,M018,57,86,3,14,Yes,15,Resigned
+E00003,1/18/2023,Finance,Accounting Associate,M028,73,51,7,22,No,4,Passed
+E00004,6/26/2023,Data Analytics,Data Analyst,M016,84,40,4,18,Yes,1,Passed
+E00005,7/2/2023,Engineering,QA Analyst,M017,57,48,0,12,No,14,Resigned
+E00006,6/14/2022,Data Analytics,Reporting Analyst,M020,34,51,8,22,No,5,Passed
+E00007,6/25/2022,Sales,Sales Analyst,M027,69,49,10,3,Yes,13,Failed
+E00008,1/26/2023,Risk & Compliance,Compliance Analyst,M017,62,68,10,7,Yes,1,Failed
+E00009,5/10/2022,Risk & Compliance,AML Analyst,M016,49,85,11,28,No,4,Failed
+E00010,2/23/2023,Engineering,Junior Software Engineer,M004,56,49,2,14,Yes,5,Resigned
+E00011,11/23/2022,Finance,Accounting Associate,M026,76,92,1,28,Yes,8,Passed
+E00012,3/16/2022,Customer Support,Customer Success Associate,M001,81,64,5,7,No,1,Passed
+E00013,2/13/2023,Sales,Account Associate,M027,77,42,2,29,Yes,2,Resigned
+E00014,2/13/2023,Finance,Accounting Associate,M008,43,59,10,24,Yes,7,Resigned
+E00015,11/18/2022,Product,Product Analyst,M022,40,88,4,15,No,12,Resigned
+E00016,3/8/2023,Risk & Compliance,Compliance Analyst,M017,46,74,12,16,Yes,10,Resigned
+E00017,9/20/2022,Sales,Account Associate,M014,86,83,4,13,No,5,Passed
+E00018,12/11/2022,Product,Business Analyst,M001,51,82,3,29,No,9,Resigned
+E00019,9/25/2022,Data Analytics,Reporting Analyst,M024,74,95,6,28,No,7,Resigned
+E00020,1/4/2022,Engineering,DevOps Associate,M018,95,50,10,24,Yes,9,Resigned
+E00021,3/31/2023,Product,Business Analyst,M024,66,73,7,18,No,13,Failed
+E00022,1/22/2022,Engineering,QA Analyst,M003,67,63,6,10,No,1,Passed
+E00023,4/13/2022,Finance,Accounting Associate,M013,46,48,7,11,No,8,Resigned
+E00024,12/13/2023,Data Analytics,Reporting Analyst,M014,65,53,5,9,No,5,Failed
+E00025,12/18/2023,Sales,Sales Development Rep,M027,90,80,9,29,No,15,Failed
+E00026,3/18/2022,Customer Support,Support Specialist,M015,39,71,5,26,Yes,3,Failed
+E00027,1/5/2022,Customer Support,Technical Support Rep,M018,63,66,9,11,Yes,0,Passed
+E00028,8/26/2023,Engineering,QA Analyst,M002,50,58,8,25,Yes,7,Resigned
+E00029,2/28/2022,Data Analytics,Reporting Analyst,M008,65,57,7,6,No,3,Resigned
+E00030,3/14/2022,Customer Support,Support Specialist,M025,40,74,10,27,No,11,Resigned
+E00031,4/27/2022,Data Analytics,Data Analyst,M027,78,72,0,25,Yes,2,Passed
+E00032,8/26/2022,Customer Support,Technical Support Rep,M025,73,43,5,25,No,5,Resigned
+E00033,3/23/2023,Product,Business Analyst,M006,31,73,7,21,No,4,Failed
+E00034,11/30/2023,Finance,Financial Analyst,M026,40,86,9,15,No,7,Resigned
+E00035,6/15/2022,Finance,Financial Analyst,M025,80,42,5,19,Yes,8,Passed
+E00036,6/12/2022,Product,Associate Product Manager,M029,84,71,4,4,Yes,9,Resigned
+E00037,2/11/2022,Risk & Compliance,Compliance Analyst,M020,34,91,10,11,No,10,Failed
+E00038,10/5/2022,Customer Support,Support Specialist,M018,66,100,12,28,Yes,0,Passed
+E00039,3/6/2023,Customer Support,Technical Support Rep,M029,57,43,8,14,No,5,Failed
+E00040,9/24/2022,Product,Product Analyst,M004,53,97,3,5,Yes,0,Failed
+E00041,3/4/2022,Risk & Compliance,Compliance Analyst,M019,34,81,0,30,No,4,Failed
+E00042,4/2/2023,Engineering,Junior Software Engineer,M019,41,98,2,16,Yes,13,Failed
+E00043,6/13/2022,Product,Product Analyst,M019,52,52,6,20,Yes,3,Passed
+E00044,9/12/2022,Product,Product Analyst,M009,59,73,3,8,Yes,2,Resigned
+E00045,3/8/2023,Sales,Sales Analyst,M018,72,76,5,25,Yes,8,Failed
+E00046,4/10/2022,Finance,FP&A Analyst,M001,36,52,0,11,No,13,Resigned
+E00047,7/9/2022,Risk & Compliance,AML Analyst,M009,44,63,3,24,Yes,9,Passed
+E00048,2/3/2023,Product,Product Analyst,M010,33,100,7,2,Yes,6,Passed
+E00049,5/25/2022,Customer Support,Support Specialist,M027,78,96,5,11,No,0,Failed
+E00050,6/7/2022,Finance,Financial Analyst,M001,62,79,3,11,Yes,6,Resigned
+E00051,3/14/2022,Data Analytics,Data Analyst,M014,77,94,1,23,Yes,13,Failed
+E00052,7/26/2023,Sales,Sales Analyst,M029,44,91,11,12,No,10,Failed
+E00053,9/7/2022,Engineering,Junior Software Engineer,M008,61,59,4,29,Yes,3,Failed
+E00054,11/13/2023,Sales,Sales Analyst,M001,45,64,1,25,No,8,Resigned
+E00055,10/17/2022,Sales,Sales Analyst,M015,98,78,8,8,Yes,10,Resigned
+E00056,4/19/2022,Risk & Compliance,Risk Associate,M025,73,71,7,24,Yes,8,Resigned
+E00057,3/29/2022,Data Analytics,Data Analyst,M002,32,67,6,7,No,4,Passed
+E00058,11/25/2022,Product,Associate Product Manager,M022,66,93,0,14,No,3,Passed
+E00059,5/19/2022,Finance,FP&A Analyst,M010,53,93,1,10,No,13,Resigned
+E00060,1/31/2023,Data Analytics,Data Analyst,M003,50,86,4,28,Yes,9,Resigned
+E00061,5/7/2022,Engineering,DevOps Associate,M020,67,48,7,13,No,8,Failed
+E00062,8/11/2022,Finance,FP&A Analyst,M010,53,80,8,9,No,8,Failed
+E00063,6/2/2022,Product,Business Analyst,M017,96,78,9,12,Yes,7,Passed
+E00064,7/24/2023,Sales,Sales Development Rep,M019,31,45,9,26,Yes,12,Failed
+E00065,3/12/2023,Sales,Sales Development Rep,M003,54,59,12,8,Yes,2,Passed
+E00066,9/22/2022,Data Analytics,Reporting Analyst,M006,71,47,1,20,No,6,Passed
+E00067,8/12/2022,Risk & Compliance,Risk Associate,M011,99,70,10,9,Yes,14,Failed
+E00068,8/12/2022,Risk & Compliance,Compliance Analyst,M002,96,91,3,26,No,7,Failed
+E00069,5/3/2023,Product,Product Analyst,M012,74,78,0,1,No,9,Passed
+E00070,3/23/2023,Engineering,Junior Software Engineer,M018,72,75,5,6,Yes,9,Failed
+E00071,12/7/2023,Engineering,DevOps Associate,M018,50,80,6,7,Yes,10,Passed
+E00072,10/6/2023,Engineering,QA Analyst,M013,78,81,5,19,Yes,12,Failed
+E00073,7/28/2022,Finance,Accounting Associate,M005,70,64,0,12,Yes,3,Failed
+E00074,8/31/2023,Engineering,DevOps Associate,M022,47,48,6,29,No,8,Resigned
+E00075,5/13/2022,Risk & Compliance,AML Analyst,M022,63,74,8,17,No,0,Passed
+E00076,2/26/2023,Customer Support,Technical Support Rep,M005,74,45,11,13,Yes,13,Passed
+E00077,5/19/2023,Product,Business Analyst,M021,34,72,3,25,Yes,9,Passed
+E00078,3/13/2022,Risk & Compliance,AML Analyst,M005,35,74,12,24,No,11,Passed
+E00079,8/10/2022,Data Analytics,BI Analyst,M030,88,88,10,17,Yes,6,Passed
+E00080,1/4/2022,Product,Product Analyst,M002,46,51,10,14,No,4,Resigned
+E00081,7/17/2023,Sales,Account Associate,M027,34,80,4,2,No,1,Failed
+E00082,8/7/2023,Sales,Account Associate,M025,49,62,4,19,Yes,4,Resigned
+E00083,2/2/2022,Finance,Accounting Associate,M019,63,83,10,14,No,6,Passed
+E00084,9/18/2022,Sales,Sales Development Rep,M013,30,70,9,10,No,8,Failed
+E00085,2/1/2022,Data Analytics,Reporting Analyst,M008,58,95,2,17,Yes,0,Passed
+E00086,11/26/2022,Sales,Account Associate,M013,30,50,5,26,Yes,8,Passed
+E00087,4/20/2023,Sales,Account Associate,M024,71,51,11,21,No,10,Failed
+E00088,12/9/2023,Customer Support,Support Specialist,M017,94,53,12,15,Yes,4,Passed
+E00089,12/6/2023,Sales,Account Associate,M025,38,85,5,7,Yes,10,Passed
+E00090,10/6/2023,Finance,Financial Analyst,M026,59,66,3,23,No,5,Failed
+E00091,7/8/2022,Engineering,DevOps Associate,M002,63,86,6,7,Yes,15,Passed
+E00092,6/2/2023,Engineering,Junior Software Engineer,M021,85,81,9,28,No,13,Passed
+E00093,6/22/2022,Customer Support,Support Specialist,M016,53,69,7,15,No,4,Failed
+E00094,6/16/2023,Sales,Sales Analyst,M020,42,89,9,15,Yes,14,Passed
+E00095,11/23/2023,Sales,Sales Development Rep,M004,70,96,6,14,Yes,0,Failed
+E00096,7/20/2022,Product,Associate Product Manager,M030,30,88,8,30,No,13,Passed
+E00097,8/26/2023,Data Analytics,Data Analyst,M005,37,85,0,12,No,8,Resigned
+E00098,7/25/2022,Engineering,Junior Software Engineer,M008,30,88,3,17,No,6,Passed
+E00099,9/28/2022,Sales,Account Associate,M027,87,41,3,10,Yes,10,Passed
+E00100,8/19/2023,Engineering,Junior Software Engineer,M026,77,93,12,27,No,9,Failed
+E00101,12/26/2023,Data Analytics,Reporting Analyst,M011,90,40,10,16,No,15,Passed
+E00102,7/3/2023,Customer Support,Support Specialist,M011,77,99,6,23,Yes,0,Passed
+E00103,12/23/2023,Engineering,Junior Software Engineer,M012,63,60,10,9,Yes,10,Failed
+E00104,9/10/2023,Finance,Financial Analyst,M022,39,70,1,22,Yes,2,Resigned
+E00105,11/29/2023,Product,Associate Product Manager,M012,36,55,3,28,Yes,10,Resigned
+E00106,7/21/2023,Risk & Compliance,AML Analyst,M013,78,52,5,11,Yes,0,Failed
+E00107,7/3/2022,Product,Product Analyst,M019,34,49,10,2,No,0,Passed
+E00108,12/29/2022,Sales,Sales Development Rep,M002,70,55,9,9,Yes,11,Resigned
+E00109,3/5/2022,Product,Business Analyst,M014,30,51,12,18,No,2,Failed
+E00110,12/4/2023,Product,Business Analyst,M016,59,95,9,27,Yes,4,Passed
+E00111,3/15/2023,Finance,FP&A Analyst,M015,66,96,7,8,Yes,6,Failed
+E00112,8/12/2022,Finance,Accounting Associate,M015,34,85,1,18,No,6,Passed
+E00113,7/22/2022,Risk & Compliance,Risk Associate,M001,45,45,0,8,Yes,5,Passed
+E00114,3/22/2022,Engineering,DevOps Associate,M028,86,51,12,12,No,11,Failed
+E00115,2/18/2022,Sales,Sales Development Rep,M016,75,44,5,30,Yes,14,Passed
+E00116,11/15/2022,Data Analytics,Reporting Analyst,M020,95,42,10,7,Yes,6,Failed
+E00117,10/30/2023,Product,Product Analyst,M015,34,47,11,7,Yes,13,Passed
+E00118,5/3/2022,Finance,Financial Analyst,M007,63,98,1,19,Yes,13,Passed
+E00119,9/5/2022,Product,Product Analyst,M025,88,68,10,20,No,0,Failed
+E00120,8/15/2023,Risk & Compliance,AML Analyst,M015,91,99,8,12,Yes,14,Passed
+E00121,6/9/2023,Customer Support,Support Specialist,M029,97,55,2,20,Yes,2,Passed
+E00122,8/23/2023,Sales,Sales Analyst,M010,76,82,6,6,No,9,Resigned
+E00123,9/5/2023,Engineering,Junior Software Engineer,M020,49,100,5,5,Yes,8,Failed
+E00124,5/9/2023,Risk & Compliance,AML Analyst,M028,61,83,5,12,Yes,5,Failed
+E00125,10/12/2022,Risk & Compliance,Compliance Analyst,M020,46,70,11,26,Yes,3,Failed
+E00126,10/26/2023,Risk & Compliance,Risk Associate,M028,33,88,9,10,No,6,Failed
+E00127,10/15/2022,Engineering,QA Analyst,M001,98,79,12,5,No,12,Passed
+E00128,4/3/2022,Product,Business Analyst,M025,49,52,8,12,Yes,5,Resigned
+E00129,6/9/2023,Engineering,QA Analyst,M004,81,72,4,22,No,13,Resigned
+E00130,6/17/2023,Data Analytics,Reporting Analyst,M001,77,77,9,28,No,14,Failed
+E00131,11/28/2022,Engineering,DevOps Associate,M022,61,87,12,6,Yes,3,Failed
+E00132,7/31/2023,Product,Associate Product Manager,M019,89,64,4,7,Yes,1,Resigned
+E00133,2/28/2022,Product,Associate Product Manager,M019,48,67,2,18,Yes,12,Failed
+E00134,3/14/2023,Risk & Compliance,Compliance Analyst,M003,59,49,12,16,No,10,Resigned
+E00135,3/21/2022,Engineering,QA Analyst,M008,72,75,3,28,Yes,15,Failed
+E00136,8/27/2023,Customer Support,Customer Success Associate,M024,82,49,11,8,Yes,4,Passed
+E00137,9/16/2022,Risk & Compliance,AML Analyst,M013,98,73,3,16,Yes,1,Passed
+E00138,11/26/2023,Sales,Sales Analyst,M002,82,95,7,19,No,2,Passed
+E00139,7/12/2022,Product,Associate Product Manager,M008,58,81,2,5,Yes,12,Passed
+E00140,10/28/2023,Finance,FP&A Analyst,M022,91,76,9,25,Yes,2,Passed
+E00141,7/22/2022,Sales,Sales Analyst,M013,98,60,0,29,No,4,Failed
+E00142,10/4/2022,Risk & Compliance,Compliance Analyst,M008,80,90,5,20,Yes,14,Resigned
+E00143,11/24/2023,Data Analytics,Data Analyst,M030,96,42,9,17,No,2,Resigned
+E00144,11/22/2022,Customer Support,Customer Success Associate,M015,66,50,7,6,Yes,1,Resigned
+E00145,1/21/2023,Risk & Compliance,Compliance Analyst,M007,80,77,9,19,No,15,Passed
+E00146,9/5/2023,Finance,Financial Analyst,M016,90,89,2,23,Yes,6,Passed
+E00147,4/30/2023,Customer Support,Support Specialist,M015,49,73,0,25,No,4,Failed
+E00148,8/20/2022,Risk & Compliance,AML Analyst,M005,90,62,4,9,No,0,Resigned
+E00149,1/27/2023,Sales,Sales Analyst,M028,36,97,8,16,No,3,Resigned
+E00150,8/21/2022,Data Analytics,Data Analyst,M011,73,40,6,17,Yes,4,Failed
+E00151,1/24/2023,Data Analytics,Reporting Analyst,M028,51,85,5,19,Yes,2,Failed
+E00152,5/25/2022,Finance,Financial Analyst,M026,67,60,6,2,Yes,11,Resigned
+E00153,6/1/2022,Data Analytics,Data Analyst,M008,85,45,1,18,No,9,Failed
+E00154,11/5/2022,Customer Support,Support Specialist,M029,76,48,2,24,No,7,Resigned
+E00155,11/30/2022,Customer Support,Customer Success Associate,M029,92,93,3,29,No,2,Failed
+E00156,12/19/2022,Data Analytics,BI Analyst,M018,31,78,10,4,No,15,Passed
+E00157,2/10/2022,Engineering,Junior Software Engineer,M012,79,87,9,21,Yes,6,Failed
+E00158,6/30/2022,Product,Business Analyst,M020,36,100,1,1,Yes,14,Passed
+E00159,9/17/2022,Product,Business Analyst,M010,71,44,9,2,No,4,Resigned
+E00160,8/9/2023,Risk & Compliance,AML Analyst,M028,56,51,11,14,Yes,7,Passed
+E00161,2/17/2022,Data Analytics,Data Analyst,M011,77,85,7,9,Yes,13,Passed
+E00162,8/18/2022,Finance,Accounting Associate,M008,43,96,10,8,No,8,Failed
+E00163,2/25/2022,Engineering,DevOps Associate,M003,58,51,10,13,Yes,1,Failed
+E00164,3/31/2022,Finance,FP&A Analyst,M023,82,77,7,29,No,11,Passed
+E00165,2/17/2023,Product,Business Analyst,M010,96,94,5,16,Yes,8,Passed
+E00166,5/14/2023,Data Analytics,BI Analyst,M018,83,99,9,24,Yes,6,Failed
+E00167,9/28/2022,Sales,Sales Analyst,M010,52,56,5,7,Yes,9,Failed
+E00168,11/1/2022,Engineering,QA Analyst,M014,45,95,12,15,No,6,Failed
+E00169,2/5/2023,Engineering,QA Analyst,M020,99,71,0,18,Yes,1,Failed
+E00170,9/14/2023,Product,Associate Product Manager,M004,69,77,8,8,Yes,15,Passed
+E00171,9/23/2022,Data Analytics,Reporting Analyst,M019,52,69,1,4,No,3,Resigned
+E00172,7/28/2022,Customer Support,Support Specialist,M022,94,95,8,18,No,4,Passed
+E00173,12/20/2022,Product,Business Analyst,M006,44,56,5,11,No,0,Passed
+E00174,6/28/2023,Risk & Compliance,AML Analyst,M010,64,64,5,10,Yes,6,Resigned
+E00175,3/30/2022,Customer Support,Customer Success Associate,M021,43,75,7,28,Yes,0,Failed
+E00176,5/23/2022,Product,Business Analyst,M015,79,70,2,16,Yes,12,Failed
+E00177,9/17/2023,Finance,Accounting Associate,M007,49,47,1,28,No,8,Failed
+E00178,10/29/2022,Product,Business Analyst,M018,35,59,9,30,Yes,0,Passed
+E00179,3/10/2022,Customer Support,Support Specialist,M002,79,82,9,11,Yes,9,Passed
+E00180,10/10/2023,Product,Business Analyst,M026,37,48,3,27,Yes,14,Resigned
+E00181,1/1/2022,Risk & Compliance,Compliance Analyst,M003,38,76,0,13,Yes,5,Failed
+E00182,12/10/2023,Product,Product Analyst,M012,62,73,9,4,No,8,Resigned
+E00183,3/4/2022,Risk & Compliance,AML Analyst,M005,99,77,7,16,Yes,0,Passed
+E00184,4/10/2022,Engineering,Junior Software Engineer,M013,88,96,11,3,Yes,5,Passed
+E00185,12/24/2022,Finance,Accounting Associate,M001,37,64,9,23,Yes,7,Passed
+E00186,9/14/2023,Finance,FP&A Analyst,M023,31,77,10,20,Yes,10,Resigned
+E00187,6/6/2022,Risk & Compliance,Risk Associate,M010,78,48,1,4,Yes,11,Resigned
+E00188,7/24/2022,Data Analytics,BI Analyst,M007,31,72,11,24,No,15,Passed
+E00189,6/8/2022,Sales,Account Associate,M023,52,98,8,22,Yes,12,Failed
+E00190,2/9/2023,Sales,Sales Development Rep,M004,42,73,8,14,Yes,13,Failed
+E00191,2/16/2023,Finance,Financial Analyst,M004,91,78,9,13,Yes,7,Resigned
+E00192,3/6/2023,Engineering,DevOps Associate,M026,35,93,3,23,Yes,9,Passed
+E00193,7/6/2022,Engineering,DevOps Associate,M011,88,52,4,14,Yes,6,Failed
+E00194,10/27/2023,Data Analytics,Data Analyst,M014,85,55,7,12,Yes,6,Passed
+E00195,3/3/2023,Finance,Financial Analyst,M023,66,84,12,1,Yes,4,Passed
+E00196,9/19/2022,Engineering,DevOps Associate,M008,60,86,8,27,No,0,Passed
+E00197,3/26/2022,Sales,Sales Development Rep,M017,98,87,3,23,Yes,3,Resigned
+E00198,3/13/2022,Finance,Accounting Associate,M007,51,45,7,4,No,11,Failed
+E00199,1/24/2022,Data Analytics,Reporting Analyst,M015,79,66,3,15,Yes,13,Passed
+E00200,7/3/2023,Engineering,Junior Software Engineer,M003,74,60,5,23,Yes,4,Resigned
+E00201,3/4/2022,Risk & Compliance,Compliance Analyst,M005,91,57,0,2,Yes,7,Failed
+E00202,11/10/2023,Sales,Sales Development Rep,M014,66,59,9,7,No,15,Resigned
+E00203,2/24/2022,Finance,Financial Analyst,M007,70,76,11,30,No,14,Passed
+E00204,1/30/2023,Finance,Accounting Associate,M001,84,88,11,2,Yes,11,Passed
+E00205,9/29/2022,Sales,Account Associate,M001,81,97,5,20,Yes,9,Passed
+E00206,7/23/2022,Sales,Sales Analyst,M016,86,98,10,29,Yes,13,Failed
+E00207,7/6/2023,Risk & Compliance,Risk Associate,M016,71,98,2,2,Yes,1,Resigned
+E00208,9/3/2022,Sales,Sales Development Rep,M026,63,42,4,3,Yes,11,Resigned
+E00209,10/2/2022,Customer Support,Customer Success Associate,M015,31,74,3,13,Yes,9,Resigned
+E00210,12/17/2023,Data Analytics,BI Analyst,M002,36,55,2,4,No,15,Failed
+E00211,6/14/2023,Product,Product Analyst,M022,70,96,0,4,No,2,Passed
+E00212,7/24/2023,Product,Product Analyst,M028,42,77,12,24,Yes,5,Passed
+E00213,8/13/2023,Data Analytics,Data Analyst,M007,48,73,12,28,No,1,Passed
+E00214,12/6/2023,Engineering,DevOps Associate,M008,79,61,8,4,Yes,0,Passed
+E00215,3/27/2022,Risk & Compliance,Compliance Analyst,M027,58,55,12,16,Yes,3,Resigned
+E00216,7/12/2022,Product,Product Analyst,M029,91,95,2,23,Yes,7,Resigned
+E00217,9/28/2023,Sales,Sales Analyst,M022,56,62,9,27,No,3,Resigned
+E00218,7/21/2022,Risk & Compliance,Risk Associate,M014,77,72,1,1,No,6,Passed
+E00219,7/2/2022,Data Analytics,BI Analyst,M012,30,81,12,10,No,11,Passed
+E00220,2/25/2022,Data Analytics,Data Analyst,M019,100,99,3,18,No,11,Passed
+E00221,7/19/2022,Sales,Account Associate,M010,63,94,4,16,Yes,10,Failed
+E00222,3/26/2023,Customer Support,Customer Success Associate,M022,85,91,3,9,No,6,Passed
+E00223,10/6/2022,Sales,Account Associate,M001,59,75,3,14,No,15,Resigned
+E00224,6/7/2023,Finance,Accounting Associate,M012,75,99,4,28,No,13,Resigned
+E00225,7/18/2022,Product,Product Analyst,M013,52,47,7,28,Yes,4,Failed
+E00226,10/31/2022,Engineering,DevOps Associate,M002,100,87,10,26,Yes,12,Passed
+E00227,6/21/2023,Customer Support,Technical Support Rep,M016,100,77,4,3,Yes,5,Resigned
+E00228,12/1/2022,Risk & Compliance,Risk Associate,M008,61,66,11,5,Yes,6,Resigned
+E00229,12/22/2022,Risk & Compliance,Risk Associate,M019,82,44,9,4,No,5,Resigned
+E00230,2/20/2023,Risk & Compliance,Risk Associate,M005,70,57,3,2,Yes,10,Passed
+E00231,10/29/2022,Product,Product Analyst,M016,53,91,1,16,No,5,Failed
+E00232,4/27/2022,Sales,Account Associate,M027,89,49,7,3,Yes,2,Passed
+E00233,9/27/2022,Customer Support,Customer Success Associate,M023,84,100,6,12,No,13,Passed
+E00234,5/30/2022,Sales,Sales Analyst,M019,75,54,8,20,No,7,Failed
+E00235,5/1/2023,Data Analytics,BI Analyst,M023,91,73,12,25,Yes,7,Passed
+E00236,11/23/2022,Engineering,QA Analyst,M008,50,85,10,22,Yes,3,Passed
+E00237,4/16/2022,Product,Business Analyst,M014,56,75,10,2,No,8,Passed
+E00238,5/25/2022,Product,Associate Product Manager,M017,71,59,4,21,No,4,Passed
+E00239,7/26/2023,Risk & Compliance,Risk Associate,M015,52,49,10,29,No,15,Resigned
+E00240,10/4/2022,Customer Support,Customer Success Associate,M025,43,90,10,18,No,15,Resigned
+E00241,8/31/2022,Sales,Account Associate,M024,82,79,8,8,Yes,9,Passed
+E00242,12/10/2023,Product,Product Analyst,M001,43,41,0,27,No,1,Failed
+E00243,7/26/2022,Sales,Sales Analyst,M015,38,46,1,3,No,2,Failed
+E00244,9/22/2023,Customer Support,Customer Success Associate,M009,62,75,5,13,No,9,Resigned
+E00245,3/4/2023,Sales,Account Associate,M028,82,83,8,10,Yes,1,Passed
+E00246,4/2/2022,Data Analytics,Reporting Analyst,M021,99,40,3,23,No,4,Resigned
+E00247,9/22/2023,Engineering,Junior Software Engineer,M023,75,61,9,19,Yes,3,Failed
+E00248,4/30/2022,Finance,FP&A Analyst,M005,39,63,1,27,No,4,Resigned
+E00249,8/21/2023,Sales,Sales Analyst,M012,55,82,5,17,No,9,Failed
+E00250,2/12/2022,Sales,Account Associate,M006,32,95,10,6,No,4,Passed
+E00251,10/6/2023,Customer Support,Support Specialist,M010,42,81,10,8,Yes,3,Failed
+E00252,12/19/2023,Customer Support,Customer Success Associate,M020,55,93,3,12,No,11,Passed
+E00253,12/27/2022,Data Analytics,Reporting Analyst,M028,85,90,11,6,No,9,Passed
+E00254,10/1/2023,Finance,Financial Analyst,M023,56,85,11,23,Yes,1,Failed
+E00255,4/10/2022,Engineering,QA Analyst,M010,88,47,0,8,Yes,8,Failed
+E00256,4/5/2022,Sales,Sales Development Rep,M002,32,75,9,19,Yes,5,Passed
+E00257,1/6/2022,Engineering,Junior Software Engineer,M012,81,42,6,22,No,0,Passed
+E00258,8/25/2022,Engineering,Junior Software Engineer,M025,47,79,10,21,Yes,11,Passed
+E00259,4/17/2023,Sales,Account Associate,M008,88,97,12,22,Yes,6,Passed
+E00260,5/2/2023,Data Analytics,BI Analyst,M022,52,92,12,10,Yes,1,Passed
+E00261,12/23/2022,Customer Support,Support Specialist,M003,76,51,9,28,Yes,12,Failed
+E00262,8/6/2022,Risk & Compliance,Compliance Analyst,M021,86,75,7,23,No,7,Resigned
+E00263,1/8/2022,Engineering,Junior Software Engineer,M024,38,68,4,22,No,5,Failed
+E00264,10/15/2022,Product,Associate Product Manager,M006,87,49,12,19,No,14,Failed
+E00265,8/30/2022,Risk & Compliance,Compliance Analyst,M019,83,83,4,22,Yes,1,Passed
+E00266,11/30/2022,Data Analytics,Data Analyst,M029,54,71,7,5,Yes,2,Passed
+E00267,12/2/2022,Sales,Account Associate,M016,61,54,12,5,Yes,14,Failed
+E00268,7/4/2023,Customer Support,Support Specialist,M008,54,79,0,2,Yes,6,Passed
+E00269,7/15/2023,Engineering,DevOps Associate,M003,31,97,8,14,Yes,12,Resigned
+E00270,7/4/2023,Engineering,DevOps Associate,M023,83,93,8,10,Yes,2,Passed
+E00271,11/21/2023,Risk & Compliance,AML Analyst,M022,96,89,5,21,No,0,Failed
+E00272,11/19/2022,Finance,FP&A Analyst,M024,81,94,4,3,No,9,Passed
+E00273,6/24/2023,Product,Associate Product Manager,M029,99,41,1,2,No,11,Resigned
+E00274,1/8/2022,Finance,Financial Analyst,M018,77,81,2,1,No,13,Failed
+E00275,10/30/2023,Sales,Account Associate,M028,60,53,4,24,Yes,12,Resigned
+E00276,11/28/2022,Risk & Compliance,Compliance Analyst,M004,63,52,3,30,Yes,8,Failed
+E00277,6/24/2022,Sales,Sales Analyst,M026,70,72,10,19,Yes,6,Resigned
+E00278,9/14/2023,Sales,Account Associate,M029,55,99,11,16,No,0,Passed
+E00279,4/25/2022,Engineering,DevOps Associate,M018,81,54,11,23,Yes,15,Passed
+E00280,6/14/2023,Customer Support,Support Specialist,M028,73,53,2,12,Yes,5,Failed
+E00281,7/1/2023,Risk & Compliance,AML Analyst,M028,96,90,7,26,Yes,7,Passed
+E00282,10/18/2022,Engineering,QA Analyst,M016,51,81,11,11,No,12,Resigned
+E00283,3/9/2022,Finance,FP&A Analyst,M013,82,64,0,24,Yes,11,Failed
+E00284,3/19/2023,Risk & Compliance,AML Analyst,M010,45,63,3,22,No,8,Passed
+E00285,9/12/2022,Product,Associate Product Manager,M019,65,69,6,13,Yes,15,Failed
+E00286,6/2/2023,Sales,Account Associate,M008,82,93,9,25,Yes,0,Passed
+E00287,9/8/2023,Customer Support,Support Specialist,M030,36,67,10,10,No,9,Resigned
+E00288,1/7/2022,Data Analytics,Reporting Analyst,M019,84,68,11,23,No,6,Failed
+E00289,9/4/2022,Risk & Compliance,Risk Associate,M011,84,80,10,4,Yes,2,Failed
+E00290,6/9/2022,Customer Support,Customer Success Associate,M024,43,94,12,28,Yes,8,Failed
+E00291,12/14/2022,Finance,FP&A Analyst,M026,82,50,11,9,Yes,5,Failed
+E00292,2/15/2023,Customer Support,Customer Success Associate,M019,44,87,9,25,Yes,13,Passed
+E00293,6/15/2023,Customer Support,Technical Support Rep,M017,32,90,9,22,Yes,9,Passed
+E00294,3/27/2023,Engineering,Junior Software Engineer,M012,86,51,6,18,No,1,Failed
+E00295,9/3/2022,Customer Support,Customer Success Associate,M025,50,47,3,6,No,9,Passed
+E00296,8/29/2022,Engineering,QA Analyst,M020,45,86,5,28,Yes,4,Passed
+E00297,6/9/2023,Product,Product Analyst,M025,96,48,10,5,Yes,10,Passed
+E00298,8/15/2023,Risk & Compliance,Risk Associate,M004,50,82,0,17,Yes,8,Failed
+E00299,11/4/2022,Engineering,QA Analyst,M001,67,98,4,23,Yes,3,Passed
+E00300,12/17/2022,Engineering,DevOps Associate,M027,34,89,12,2,Yes,5,Resigned
+E00301,10/25/2022,Data Analytics,Reporting Analyst,M007,39,48,1,9,Yes,10,Failed
+E00302,10/19/2023,Customer Support,Technical Support Rep,M011,91,98,11,20,No,5,Passed
+E00303,4/19/2022,Customer Support,Technical Support Rep,M007,79,64,9,23,No,5,Failed
+E00304,12/6/2022,Sales,Sales Analyst,M027,76,44,12,22,No,6,Failed
+E00305,3/31/2022,Engineering,Junior Software Engineer,M014,52,60,9,2,No,5,Passed
+E00306,2/2/2022,Data Analytics,BI Analyst,M014,72,72,0,12,No,14,Failed
+E00307,11/14/2023,Data Analytics,BI Analyst,M029,83,60,8,12,No,14,Resigned
+E00308,10/25/2023,Finance,Accounting Associate,M004,86,100,0,26,Yes,1,Passed
+E00309,11/9/2022,Data Analytics,BI Analyst,M019,61,85,1,8,Yes,1,Passed
+E00310,8/7/2023,Customer Support,Customer Success Associate,M015,82,76,4,27,Yes,6,Failed
+E00311,12/20/2022,Sales,Sales Development Rep,M018,42,71,3,17,No,12,Passed
+E00312,4/24/2023,Sales,Account Associate,M002,91,59,12,21,Yes,6,Passed
+E00313,12/23/2023,Customer Support,Customer Success Associate,M023,55,47,0,2,Yes,13,Failed
+E00314,3/20/2023,Sales,Sales Analyst,M025,62,87,5,29,No,14,Failed
+E00315,2/10/2023,Finance,Financial Analyst,M015,97,48,0,23,No,15,Resigned
+E00316,8/8/2023,Engineering,QA Analyst,M019,57,65,3,13,No,1,Failed
+E00317,8/6/2023,Risk & Compliance,Compliance Analyst,M002,88,48,1,4,No,7,Failed
+E00318,9/18/2022,Customer Support,Technical Support Rep,M004,45,72,6,22,Yes,2,Passed
+E00319,9/10/2022,Engineering,DevOps Associate,M023,39,59,3,4,Yes,6,Failed
+E00320,4/12/2023,Data Analytics,BI Analyst,M003,57,93,4,27,Yes,1,Passed
+E00321,8/25/2023,Engineering,DevOps Associate,M021,36,66,5,11,No,0,Failed
+E00322,5/2/2023,Sales,Sales Analyst,M013,64,79,1,5,Yes,8,Failed
+E00323,10/15/2022,Risk & Compliance,Risk Associate,M025,50,51,12,20,Yes,14,Failed
+E00324,6/20/2022,Data Analytics,BI Analyst,M023,43,55,2,17,Yes,3,Failed
+E00325,12/31/2023,Sales,Sales Analyst,M019,95,43,5,20,No,15,Resigned
+E00326,6/25/2022,Data Analytics,Reporting Analyst,M006,93,49,9,5,Yes,6,Passed
+E00327,9/26/2022,Finance,Financial Analyst,M016,44,99,3,13,Yes,2,Failed
+E00328,8/28/2022,Risk & Compliance,Risk Associate,M005,76,86,2,2,No,7,Passed
+E00329,10/5/2022,Risk & Compliance,Compliance Analyst,M020,57,61,6,28,Yes,8,Failed
+E00330,9/29/2022,Engineering,DevOps Associate,M001,71,75,0,11,Yes,12,Failed
+E00331,1/18/2023,Risk & Compliance,Risk Associate,M015,52,46,1,7,No,11,Failed
+E00332,9/28/2023,Customer Support,Customer Success Associate,M029,69,89,12,9,No,7,Failed
+E00333,12/23/2023,Risk & Compliance,Risk Associate,M019,70,80,11,8,No,15,Failed
+E00334,10/17/2022,Data Analytics,Reporting Analyst,M009,90,42,3,14,Yes,14,Resigned
+E00335,7/31/2023,Sales,Sales Development Rep,M014,55,77,7,2,Yes,5,Passed
+E00336,4/26/2023,Finance,Financial Analyst,M017,47,100,8,13,Yes,1,Passed
+E00337,9/26/2022,Sales,Sales Development Rep,M005,31,73,11,1,No,5,Failed
+E00338,12/5/2023,Engineering,Junior Software Engineer,M002,87,73,8,22,No,14,Failed
+E00339,3/26/2023,Data Analytics,Data Analyst,M021,83,47,9,15,No,14,Resigned
+E00340,12/7/2023,Engineering,QA Analyst,M022,88,51,9,13,Yes,14,Passed
+E00341,1/24/2023,Risk & Compliance,Compliance Analyst,M007,84,87,3,6,Yes,11,Passed
+E00342,7/14/2023,Customer Support,Technical Support Rep,M001,58,52,8,25,Yes,3,Resigned
+E00343,10/18/2023,Data Analytics,Reporting Analyst,M030,52,57,2,26,No,8,Failed
+E00344,6/3/2022,Data Analytics,BI Analyst,M022,68,84,6,26,Yes,10,Resigned
+E00345,2/22/2022,Customer Support,Support Specialist,M019,35,45,8,24,Yes,12,Failed
+E00346,11/8/2023,Finance,FP&A Analyst,M029,48,82,8,25,No,7,Failed
+E00347,10/9/2022,Finance,Financial Analyst,M017,83,88,4,6,Yes,10,Failed
+E00348,8/23/2022,Risk & Compliance,Compliance Analyst,M029,72,87,10,10,No,1,Passed
+E00349,12/7/2022,Finance,FP&A Analyst,M023,69,63,11,15,Yes,15,Resigned
+E00350,8/15/2022,Customer Support,Customer Success Associate,M004,93,68,12,15,No,5,Failed
+E00351,6/3/2022,Data Analytics,Reporting Analyst,M022,83,84,8,11,No,4,Passed
+E00352,8/29/2023,Engineering,Junior Software Engineer,M019,38,51,4,10,No,12,Failed
+E00353,5/11/2023,Customer Support,Customer Success Associate,M022,98,49,5,1,No,5,Resigned
+E00354,5/11/2023,Data Analytics,Data Analyst,M005,63,96,5,9,No,5,Resigned
+E00355,1/12/2022,Customer Support,Support Specialist,M021,69,62,8,26,Yes,8,Failed
+E00356,5/11/2022,Finance,FP&A Analyst,M029,82,46,0,30,No,0,Resigned
+E00357,11/26/2022,Engineering,QA Analyst,M021,90,81,2,7,No,9,Passed
+E00358,4/16/2022,Risk & Compliance,Risk Associate,M029,54,45,7,24,Yes,12,Passed
+E00359,4/5/2023,Customer Support,Support Specialist,M001,61,43,4,13,No,3,Failed
+E00360,2/24/2022,Engineering,QA Analyst,M004,39,86,0,17,No,2,Passed
+E00361,1/8/2023,Data Analytics,BI Analyst,M012,100,59,3,10,No,11,Resigned
+E00362,9/8/2022,Risk & Compliance,Risk Associate,M025,55,95,0,29,Yes,1,Failed
+E00363,5/10/2022,Engineering,QA Analyst,M019,90,95,8,8,Yes,12,Passed
+E00364,4/26/2023,Data Analytics,Data Analyst,M030,63,42,2,28,Yes,9,Failed
+E00365,10/23/2023,Finance,Financial Analyst,M021,43,93,4,13,Yes,9,Resigned
+E00366,7/7/2023,Engineering,DevOps Associate,M019,93,45,0,3,Yes,15,Failed
+E00367,11/15/2022,Sales,Sales Development Rep,M013,46,84,2,15,No,2,Resigned
+E00368,9/21/2023,Finance,Accounting Associate,M023,80,82,3,29,Yes,4,Failed
+E00369,3/27/2023,Finance,Financial Analyst,M003,45,41,10,28,Yes,8,Failed
+E00370,5/27/2022,Risk & Compliance,Risk Associate,M024,66,91,5,19,No,10,Failed
+E00371,7/2/2023,Sales,Sales Development Rep,M013,71,67,9,1,Yes,4,Passed
+E00372,2/5/2023,Customer Support,Customer Success Associate,M029,53,48,4,15,Yes,7,Passed
+E00373,5/10/2022,Product,Business Analyst,M024,31,53,1,6,No,12,Passed
+E00374,5/24/2022,Data Analytics,Reporting Analyst,M005,97,92,2,12,Yes,14,Failed
+E00375,12/20/2023,Sales,Sales Development Rep,M019,76,90,10,29,Yes,9,Failed
+E00376,8/12/2022,Product,Business Analyst,M012,68,82,3,18,Yes,2,Passed
+E00377,11/2/2022,Sales,Account Associate,M006,89,97,10,26,Yes,12,Resigned
+E00378,7/7/2022,Customer Support,Technical Support Rep,M016,47,67,11,2,No,7,Failed
+E00379,6/13/2022,Sales,Sales Analyst,M002,44,58,4,28,No,3,Failed
+E00380,10/5/2023,Data Analytics,BI Analyst,M005,95,47,7,5,Yes,15,Resigned
+E00381,10/30/2022,Product,Product Analyst,M014,93,87,8,30,Yes,15,Passed
+E00382,9/18/2022,Data Analytics,BI Analyst,M012,96,56,9,5,Yes,13,Passed
+E00383,6/30/2022,Risk & Compliance,Risk Associate,M028,88,66,1,10,No,3,Failed
+E00384,2/13/2022,Sales,Sales Development Rep,M002,76,94,0,16,Yes,6,Resigned
+E00385,6/10/2022,Product,Product Analyst,M008,70,70,0,7,No,11,Resigned
+E00386,12/24/2022,Engineering,DevOps Associate,M006,100,63,5,15,No,10,Resigned
+E00387,3/19/2022,Sales,Sales Development Rep,M022,78,60,11,19,No,10,Failed
+E00388,4/5/2023,Product,Associate Product Manager,M030,99,59,8,9,Yes,15,Passed
+E00389,5/17/2023,Risk & Compliance,Risk Associate,M012,46,86,10,8,No,10,Resigned
+E00390,8/31/2022,Product,Business Analyst,M013,66,77,12,20,Yes,7,Passed
+E00391,6/15/2022,Engineering,Junior Software Engineer,M012,87,89,1,7,No,8,Resigned
+E00392,4/3/2022,Customer Support,Support Specialist,M008,39,65,2,8,Yes,1,Passed
+E00393,3/8/2022,Risk & Compliance,AML Analyst,M016,77,64,3,7,Yes,2,Passed
+E00394,2/17/2022,Risk & Compliance,Compliance Analyst,M009,93,44,8,19,Yes,15,Failed
+E00395,8/26/2023,Product,Business Analyst,M022,53,62,3,28,No,14,Failed
+E00396,11/7/2022,Risk & Compliance,Risk Associate,M008,51,65,12,28,Yes,12,Passed
+E00397,10/4/2022,Customer Support,Support Specialist,M010,97,79,7,8,Yes,11,Passed
+E00398,7/20/2022,Product,Business Analyst,M029,99,96,6,12,Yes,2,Passed
+E00399,1/12/2022,Product,Associate Product Manager,M008,72,91,10,22,Yes,5,Passed
+E00400,10/18/2022,Product,Business Analyst,M018,55,82,5,10,No,7,Failed
+E00401,4/13/2023,Sales,Sales Analyst,M014,57,64,1,13,Yes,8,Resigned
+E00402,12/29/2023,Data Analytics,Reporting Analyst,M021,43,86,6,19,No,3,Failed
+E00403,4/1/2022,Data Analytics,Reporting Analyst,M026,83,63,7,6,Yes,6,Resigned
+E00404,7/31/2023,Product,Business Analyst,M005,66,100,3,20,Yes,8,Failed
+E00405,5/12/2022,Product,Product Analyst,M001,39,91,3,9,Yes,4,Failed
+E00406,7/29/2023,Sales,Account Associate,M026,78,80,7,15,No,1,Failed
+E00407,12/9/2023,Data Analytics,Reporting Analyst,M028,42,52,3,5,Yes,8,Failed
+E00408,8/14/2023,Sales,Sales Development Rep,M012,52,49,2,23,Yes,9,Passed
+E00409,7/14/2022,Finance,FP&A Analyst,M004,71,61,2,18,No,10,Failed
+E00410,4/27/2022,Risk & Compliance,Risk Associate,M025,84,90,1,5,No,0,Passed
+E00411,4/16/2022,Risk & Compliance,Risk Associate,M011,50,52,5,2,Yes,10,Resigned
+E00412,10/4/2023,Sales,Account Associate,M002,31,71,2,9,Yes,6,Failed
+E00413,6/2/2023,Risk & Compliance,Compliance Analyst,M018,38,60,8,21,Yes,6,Failed
+E00414,7/15/2023,Finance,FP&A Analyst,M017,87,53,8,19,No,9,Passed
+E00415,11/29/2022,Customer Support,Customer Success Associate,M023,100,90,6,28,Yes,0,Passed
+E00416,4/18/2023,Finance,FP&A Analyst,M030,92,86,4,6,No,0,Passed
+E00417,10/23/2022,Engineering,Junior Software Engineer,M011,58,95,5,15,Yes,11,Failed
+E00418,12/31/2023,Customer Support,Support Specialist,M008,52,80,2,24,Yes,0,Failed
+E00419,2/14/2023,Sales,Sales Analyst,M020,47,50,9,19,No,5,Failed
+E00420,11/2/2022,Finance,FP&A Analyst,M007,97,75,4,22,No,6,Failed
+E00421,11/8/2022,Finance,FP&A Analyst,M010,70,77,0,19,Yes,14,Resigned
+E00422,9/18/2023,Data Analytics,Data Analyst,M024,56,53,7,18,Yes,14,Failed
+E00423,3/30/2022,Risk & Compliance,Risk Associate,M022,39,50,2,30,Yes,13,Passed
+E00424,10/23/2022,Risk & Compliance,Compliance Analyst,M009,45,64,1,5,No,5,Failed
+E00425,6/18/2022,Engineering,Junior Software Engineer,M024,77,62,12,6,No,14,Resigned
+E00426,5/12/2022,Product,Product Analyst,M014,97,85,4,28,No,12,Failed
+E00427,9/19/2022,Finance,Financial Analyst,M025,64,62,9,26,Yes,11,Failed
+E00428,12/17/2022,Customer Support,Support Specialist,M009,74,81,6,29,No,3,Passed
+E00429,11/30/2022,Risk & Compliance,AML Analyst,M013,67,99,0,11,No,6,Resigned
+E00430,12/25/2022,Data Analytics,Data Analyst,M024,72,91,7,25,Yes,9,Passed
+E00431,2/20/2023,Risk & Compliance,AML Analyst,M018,46,57,0,24,Yes,8,Failed
+E00432,9/19/2022,Product,Associate Product Manager,M005,85,53,6,30,Yes,12,Passed
+E00433,12/19/2022,Customer Support,Customer Success Associate,M024,75,58,4,7,No,4,Failed
+E00434,4/19/2023,Customer Support,Support Specialist,M029,34,56,2,12,Yes,15,Failed
+E00435,8/16/2022,Data Analytics,BI Analyst,M011,65,47,0,27,Yes,0,Resigned
+E00436,1/31/2023,Risk & Compliance,Risk Associate,M007,35,68,2,29,No,15,Resigned
+E00437,12/13/2022,Data Analytics,Data Analyst,M003,58,96,6,12,Yes,8,Passed
+E00438,6/19/2022,Engineering,QA Analyst,M006,86,49,5,6,Yes,8,Passed
+E00439,8/11/2023,Finance,FP&A Analyst,M023,64,77,11,25,Yes,14,Failed
+E00440,2/25/2022,Data Analytics,Reporting Analyst,M007,85,66,3,22,No,1,Passed
+E00441,4/18/2022,Risk & Compliance,Compliance Analyst,M024,53,82,3,10,No,9,Passed
+E00442,9/14/2023,Risk & Compliance,Compliance Analyst,M001,58,58,2,23,No,14,Failed
+E00443,10/26/2023,Data Analytics,BI Analyst,M030,89,61,12,3,Yes,3,Passed
+E00444,3/30/2022,Sales,Sales Analyst,M013,34,79,4,4,Yes,5,Passed
+E00445,5/29/2022,Product,Associate Product Manager,M029,98,100,9,12,Yes,2,Passed
+E00446,1/17/2022,Customer Support,Support Specialist,M030,36,47,3,11,Yes,10,Passed
+E00447,3/15/2023,Product,Business Analyst,M021,99,68,9,3,No,3,Failed
+E00448,7/7/2023,Risk & Compliance,Risk Associate,M007,52,53,6,25,Yes,6,Passed
+E00449,7/11/2022,Finance,FP&A Analyst,M001,69,40,9,30,No,3,Passed
+E00450,10/17/2023,Customer Support,Customer Success Associate,M005,57,99,12,20,Yes,3,Passed
+E00451,9/16/2022,Product,Business Analyst,M022,76,92,8,21,No,0,Failed
+E00452,9/29/2022,Customer Support,Customer Success Associate,M026,76,64,11,27,Yes,4,Resigned
+E00453,3/16/2022,Sales,Sales Analyst,M030,76,53,8,21,Yes,6,Resigned
+E00454,6/18/2023,Finance,Financial Analyst,M005,65,91,11,27,No,0,Failed
+E00455,12/5/2023,Product,Associate Product Manager,M025,100,52,3,17,Yes,3,Failed
+E00456,9/4/2022,Product,Product Analyst,M018,97,52,6,19,Yes,14,Passed
+E00457,1/4/2023,Risk & Compliance,Compliance Analyst,M006,47,51,8,29,No,9,Failed
+E00458,4/26/2023,Product,Associate Product Manager,M004,85,89,5,22,Yes,7,Passed
+E00459,6/24/2022,Engineering,QA Analyst,M004,41,67,3,8,No,7,Failed
+E00460,11/9/2022,Product,Business Analyst,M008,75,47,3,23,Yes,11,Failed
+E00461,7/23/2023,Data Analytics,BI Analyst,M004,51,67,8,17,Yes,11,Failed
+E00462,4/11/2022,Product,Product Analyst,M012,97,78,10,24,No,3,Passed
+E00463,8/21/2023,Sales,Account Associate,M013,80,91,3,23,Yes,11,Passed
+E00464,8/7/2022,Sales,Sales Analyst,M004,98,53,5,29,Yes,4,Failed
+E00465,9/8/2022,Risk & Compliance,Risk Associate,M003,55,75,11,28,Yes,10,Passed
+E00466,12/7/2023,Sales,Sales Development Rep,M029,88,60,6,5,Yes,11,Passed
+E00467,5/21/2022,Data Analytics,BI Analyst,M006,88,95,10,17,No,11,Passed
+E00468,1/8/2023,Engineering,Junior Software Engineer,M025,66,78,10,11,No,7,Failed
+E00469,9/26/2023,Customer Support,Support Specialist,M010,88,59,10,15,Yes,3,Resigned
+E00470,6/23/2023,Engineering,QA Analyst,M012,77,46,6,12,Yes,2,Passed
+E00471,11/29/2022,Sales,Account Associate,M017,52,40,10,18,Yes,1,Passed
+E00472,7/18/2022,Engineering,DevOps Associate,M023,48,49,11,16,No,15,Failed
+E00473,7/31/2023,Product,Business Analyst,M009,62,61,0,5,Yes,10,Passed
+E00474,12/15/2023,Finance,Accounting Associate,M012,45,99,10,21,No,11,Failed
+E00475,5/13/2022,Customer Support,Support Specialist,M011,33,73,10,21,Yes,10,Passed
+E00476,4/8/2022,Data Analytics,Reporting Analyst,M006,70,70,7,15,No,11,Failed
+E00477,7/19/2022,Sales,Account Associate,M018,65,64,12,3,No,13,Failed
+E00478,2/10/2022,Finance,Financial Analyst,M019,39,59,2,10,Yes,1,Resigned
+E00479,3/31/2022,Finance,FP&A Analyst,M022,78,58,5,12,Yes,13,Resigned
+E00480,10/13/2022,Finance,FP&A Analyst,M009,62,68,1,22,Yes,10,Failed
+E00481,1/21/2023,Finance,FP&A Analyst,M018,62,83,4,9,Yes,7,Resigned
+E00482,8/23/2023,Engineering,DevOps Associate,M010,71,72,2,22,No,0,Failed
+E00483,11/16/2023,Finance,Accounting Associate,M027,95,86,5,7,No,7,Resigned
+E00484,1/26/2023,Data Analytics,Reporting Analyst,M005,49,52,6,8,No,13,Failed
+E00485,5/31/2022,Risk & Compliance,AML Analyst,M004,95,49,3,10,Yes,10,Resigned
+E00486,2/9/2022,Data Analytics,Reporting Analyst,M009,83,91,12,10,No,8,Passed
+E00487,5/24/2023,Risk & Compliance,AML Analyst,M027,71,67,5,29,No,1,Failed
+E00488,9/9/2023,Customer Support,Support Specialist,M021,76,68,4,26,No,2,Passed
+E00489,10/2/2023,Sales,Sales Development Rep,M028,58,44,8,8,No,11,Resigned
+E00490,5/28/2022,Data Analytics,Data Analyst,M028,45,53,8,23,No,13,Resigned
+E00491,1/9/2023,Sales,Sales Analyst,M016,49,64,6,21,Yes,4,Resigned
+E00492,9/30/2022,Finance,FP&A Analyst,M007,39,46,7,13,Yes,11,Resigned
+E00493,2/6/2022,Product,Product Analyst,M005,43,97,12,8,Yes,12,Passed
+E00494,6/1/2022,Risk & Compliance,Compliance Analyst,M001,45,61,1,2,Yes,8,Failed
+E00495,7/12/2022,Product,Product Analyst,M002,48,43,2,29,Yes,3,Failed
+E00496,10/12/2022,Customer Support,Customer Success Associate,M021,98,56,9,10,No,14,Resigned
+E00497,4/24/2023,Finance,FP&A Analyst,M010,64,55,4,23,Yes,9,Failed
+E00498,1/8/2023,Customer Support,Customer Success Associate,M011,33,46,12,11,Yes,7,Passed
+E00499,6/3/2022,Engineering,DevOps Associate,M009,75,70,3,19,Yes,6,Failed
+E00500,6/12/2022,Sales,Sales Development Rep,M013,36,60,10,29,Yes,12,Failed
+E00501,12/14/2023,Customer Support,Support Specialist,M014,48,61,8,22,Yes,2,Passed
+E00502,2/10/2023,Product,Business Analyst,M014,95,88,7,6,Yes,6,Passed
+E00503,4/5/2022,Engineering,Junior Software Engineer,M002,76,73,7,17,No,0,Passed
+E00504,3/12/2023,Customer Support,Customer Success Associate,M023,54,94,5,25,No,14,Resigned
+E00505,1/21/2022,Finance,FP&A Analyst,M003,91,85,4,6,Yes,12,Passed
+E00506,11/8/2023,Customer Support,Support Specialist,M003,50,45,6,21,Yes,10,Failed
+E00507,7/6/2022,Risk & Compliance,Risk Associate,M020,81,88,10,26,Yes,5,Failed
+E00508,11/29/2022,Customer Support,Customer Success Associate,M004,98,88,3,29,Yes,4,Resigned
+E00509,3/29/2023,Product,Business Analyst,M005,81,57,8,29,Yes,1,Passed
+E00510,12/19/2022,Finance,Accounting Associate,M023,63,52,9,19,Yes,8,Passed
+E00511,5/14/2023,Data Analytics,BI Analyst,M020,63,95,4,8,No,13,Failed
+E00512,6/18/2023,Engineering,QA Analyst,M004,46,81,2,15,Yes,9,Resigned
+E00513,10/23/2022,Customer Support,Technical Support Rep,M028,98,98,10,13,No,8,Failed
+E00514,8/25/2023,Data Analytics,Data Analyst,M007,80,55,9,25,Yes,12,Failed
+E00515,12/11/2023,Customer Support,Technical Support Rep,M013,32,47,2,22,Yes,6,Failed
+E00516,9/16/2023,Customer Support,Support Specialist,M022,100,98,7,12,No,1,Passed
+E00517,4/24/2022,Finance,FP&A Analyst,M018,98,97,5,11,No,1,Failed
+E00518,11/7/2023,Sales,Sales Development Rep,M028,32,83,0,19,No,15,Passed
+E00519,8/2/2022,Risk & Compliance,AML Analyst,M025,44,53,0,11,No,10,Passed
+E00520,9/10/2023,Customer Support,Technical Support Rep,M030,77,55,4,28,No,15,Resigned
+E00521,10/3/2022,Finance,Accounting Associate,M028,50,82,10,22,Yes,14,Failed
+E00522,5/24/2022,Risk & Compliance,Compliance Analyst,M001,66,91,2,14,Yes,4,Resigned
+E00523,2/14/2022,Engineering,DevOps Associate,M013,87,44,2,27,No,5,Resigned
+E00524,2/5/2022,Sales,Account Associate,M029,85,55,0,8,Yes,11,Resigned
+E00525,11/30/2022,Finance,Financial Analyst,M022,54,98,5,12,No,2,Passed
+E00526,1/17/2023,Sales,Sales Development Rep,M026,52,55,5,15,No,8,Failed
+E00527,2/19/2022,Sales,Sales Analyst,M016,68,85,4,1,No,9,Resigned
+E00528,8/29/2022,Customer Support,Customer Success Associate,M007,63,46,10,29,Yes,4,Failed
+E00529,4/9/2022,Product,Associate Product Manager,M012,66,48,9,8,No,9,Passed
+E00530,5/24/2023,Risk & Compliance,AML Analyst,M008,63,61,12,6,Yes,1,Failed
+E00531,10/11/2023,Risk & Compliance,Compliance Analyst,M028,72,73,3,20,Yes,12,Failed
+E00532,5/27/2023,Sales,Account Associate,M029,76,69,0,11,No,13,Resigned
+E00533,10/31/2023,Data Analytics,Reporting Analyst,M023,58,52,11,25,Yes,12,Failed
+E00534,1/22/2022,Engineering,QA Analyst,M013,70,57,11,20,Yes,6,Resigned
+E00535,12/19/2022,Data Analytics,Data Analyst,M001,95,69,4,27,Yes,4,Resigned
+E00536,9/7/2022,Product,Business Analyst,M029,47,91,9,9,No,0,Failed
+E00537,3/16/2023,Finance,Accounting Associate,M004,41,65,0,18,Yes,1,Resigned
+E00538,2/19/2023,Product,Associate Product Manager,M009,31,88,0,2,Yes,10,Passed
+E00539,1/3/2022,Finance,Accounting Associate,M011,74,71,12,8,Yes,15,Failed
+E00540,6/24/2023,Engineering,DevOps Associate,M025,67,49,3,15,Yes,14,Failed
+E00541,2/1/2023,Engineering,DevOps Associate,M023,35,41,5,4,No,13,Failed
+E00542,6/6/2022,Product,Associate Product Manager,M001,81,67,3,18,Yes,4,Failed
+E00543,10/8/2022,Engineering,QA Analyst,M024,95,69,7,30,No,15,Failed
+E00544,7/21/2022,Data Analytics,Data Analyst,M013,93,85,5,7,Yes,3,Passed
+E00545,11/24/2022,Engineering,Junior Software Engineer,M019,37,51,6,3,No,4,Resigned
+E00546,4/18/2022,Customer Support,Technical Support Rep,M023,49,49,4,22,Yes,3,Failed
+E00547,10/14/2022,Risk & Compliance,AML Analyst,M027,88,86,5,22,No,15,Resigned
+E00548,11/1/2022,Engineering,DevOps Associate,M024,40,41,7,9,Yes,0,Passed
+E00549,4/15/2023,Risk & Compliance,Risk Associate,M016,35,79,7,8,Yes,12,Passed
+E00550,12/20/2022,Engineering,Junior Software Engineer,M009,39,83,3,28,No,4,Failed
+E00551,11/18/2022,Data Analytics,BI Analyst,M007,82,63,9,15,No,14,Failed
+E00552,7/19/2023,Product,Business Analyst,M007,36,57,10,9,No,8,Resigned
+E00553,8/6/2023,Risk & Compliance,AML Analyst,M003,95,42,10,14,Yes,5,Passed
+E00554,5/20/2022,Product,Product Analyst,M014,38,81,9,16,No,4,Failed
+E00555,12/2/2023,Customer Support,Technical Support Rep,M009,38,95,5,5,No,2,Failed
+E00556,2/3/2023,Customer Support,Customer Success Associate,M030,91,53,9,4,Yes,8,Passed
+E00557,9/21/2023,Sales,Sales Analyst,M017,39,83,5,11,Yes,8,Passed
+E00558,9/2/2023,Sales,Sales Development Rep,M014,42,68,3,29,No,15,Failed
+E00559,1/30/2022,Data Analytics,Data Analyst,M009,53,50,3,20,No,5,Resigned
+E00560,8/28/2022,Finance,Financial Analyst,M027,87,79,1,24,Yes,6,Passed
+E00561,4/26/2022,Customer Support,Customer Success Associate,M008,54,64,7,10,No,3,Failed
+E00562,1/17/2022,Finance,Financial Analyst,M024,67,89,12,13,No,7,Resigned
+E00563,6/3/2022,Customer Support,Support Specialist,M008,95,58,11,28,No,10,Failed
+E00564,3/21/2022,Sales,Sales Development Rep,M029,53,49,5,4,Yes,10,Failed
+E00565,7/28/2023,Engineering,Junior Software Engineer,M021,39,40,8,21,Yes,4,Failed
+E00566,12/25/2022,Risk & Compliance,Risk Associate,M030,53,93,10,18,No,15,Failed
+E00567,2/24/2022,Data Analytics,Reporting Analyst,M008,59,71,1,22,No,1,Passed
+E00568,8/6/2022,Engineering,DevOps Associate,M005,67,54,7,10,Yes,9,Failed
+E00569,6/17/2023,Engineering,Junior Software Engineer,M002,86,81,9,3,No,1,Passed
+E00570,2/24/2023,Customer Support,Customer Success Associate,M019,84,67,7,15,No,11,Failed
+E00571,2/14/2023,Finance,FP&A Analyst,M029,64,60,6,27,Yes,5,Failed
+E00572,2/4/2023,Sales,Sales Development Rep,M022,85,76,11,1,Yes,2,Passed
+E00573,8/9/2023,Data Analytics,Data Analyst,M008,90,64,8,4,Yes,2,Resigned
+E00574,10/23/2022,Finance,FP&A Analyst,M020,75,75,1,14,No,9,Resigned
+E00575,3/20/2022,Customer Support,Support Specialist,M027,72,86,3,18,Yes,10,Failed
+E00576,12/3/2023,Sales,Sales Development Rep,M008,54,63,6,13,No,15,Failed
+E00577,1/8/2022,Engineering,DevOps Associate,M018,97,97,6,27,No,2,Passed
+E00578,5/30/2023,Customer Support,Support Specialist,M009,78,77,11,1,Yes,13,Passed
+E00579,9/2/2022,Risk & Compliance,AML Analyst,M005,97,98,7,3,No,10,Passed
+E00580,2/16/2023,Customer Support,Technical Support Rep,M019,82,93,8,13,No,12,Failed
+E00581,3/3/2023,Engineering,QA Analyst,M014,50,92,2,29,No,3,Failed
+E00582,4/9/2023,Customer Support,Customer Success Associate,M015,41,88,4,14,Yes,0,Passed
+E00583,4/23/2022,Sales,Account Associate,M010,81,83,2,15,Yes,6,Failed
+E00584,9/3/2023,Risk & Compliance,Compliance Analyst,M011,65,60,0,28,Yes,9,Failed
+E00585,3/7/2023,Risk & Compliance,AML Analyst,M028,71,69,1,22,Yes,13,Failed
+E00586,10/10/2023,Data Analytics,Reporting Analyst,M001,31,41,3,16,Yes,15,Failed
+E00587,2/25/2023,Data Analytics,Reporting Analyst,M011,50,63,1,15,Yes,8,Passed
+E00588,12/17/2022,Customer Support,Technical Support Rep,M017,49,50,2,12,Yes,13,Resigned
+E00589,4/25/2022,Sales,Sales Development Rep,M027,43,73,5,27,No,7,Resigned
+E00590,3/12/2022,Sales,Sales Development Rep,M018,96,48,7,18,No,0,Resigned
+E00591,12/10/2023,Risk & Compliance,AML Analyst,M011,46,84,12,9,No,14,Passed
+E00592,3/1/2022,Finance,FP&A Analyst,M001,77,60,9,11,No,11,Failed
+E00593,10/22/2022,Customer Support,Support Specialist,M011,67,83,11,4,Yes,6,Passed
+E00594,6/13/2023,Data Analytics,Data Analyst,M019,91,63,1,12,Yes,8,Failed
+E00595,12/12/2022,Customer Support,Support Specialist,M015,69,41,7,22,Yes,0,Failed
+E00596,3/18/2022,Customer Support,Technical Support Rep,M003,46,74,4,4,Yes,4,Resigned
+E00597,5/17/2023,Sales,Sales Development Rep,M019,34,86,12,30,Yes,15,Passed
+E00598,6/27/2023,Risk & Compliance,Compliance Analyst,M028,60,68,1,15,Yes,2,Failed
+E00599,12/15/2022,Finance,Accounting Associate,M024,80,44,12,23,Yes,14,Passed
+E00600,2/17/2023,Data Analytics,BI Analyst,M020,98,50,4,27,Yes,0,Passed
+E00601,7/30/2023,Product,Associate Product Manager,M002,32,72,0,3,No,3,Failed
+E00602,3/28/2022,Customer Support,Customer Success Associate,M022,58,87,1,19,No,13,Resigned
+E00603,8/6/2022,Risk & Compliance,Risk Associate,M005,89,58,2,7,No,9,Resigned
+E00604,4/30/2023,Sales,Sales Analyst,M030,37,44,5,23,No,3,Resigned
+E00605,12/21/2023,Finance,FP&A Analyst,M005,94,71,6,12,No,9,Resigned
+E00606,10/5/2023,Product,Associate Product Manager,M020,30,84,11,24,No,7,Failed
+E00607,1/26/2023,Customer Support,Technical Support Rep,M010,67,63,3,6,No,7,Resigned
+E00608,2/13/2022,Sales,Sales Development Rep,M012,64,91,1,25,Yes,13,Resigned
+E00609,3/13/2023,Customer Support,Technical Support Rep,M023,89,41,0,16,No,6,Resigned
+E00610,3/9/2022,Data Analytics,BI Analyst,M025,68,78,7,4,Yes,12,Passed
+E00611,2/23/2022,Customer Support,Customer Success Associate,M002,77,83,0,25,No,2,Passed
+E00612,8/13/2023,Customer Support,Support Specialist,M011,62,98,10,12,Yes,9,Failed
+E00613,9/18/2023,Data Analytics,Reporting Analyst,M012,98,48,8,16,Yes,12,Passed
+E00614,5/6/2023,Risk & Compliance,AML Analyst,M009,67,93,0,21,No,4,Failed
+E00615,5/10/2022,Engineering,QA Analyst,M026,67,99,0,8,Yes,7,Resigned
+E00616,8/5/2022,Customer Support,Customer Success Associate,M023,92,75,7,10,Yes,5,Passed
+E00617,2/3/2023,Risk & Compliance,Compliance Analyst,M009,85,70,12,12,No,3,Failed
+E00618,7/6/2022,Customer Support,Support Specialist,M024,58,50,0,8,Yes,1,Failed
+E00619,6/22/2022,Customer Support,Technical Support Rep,M018,81,86,4,22,No,6,Failed
+E00620,8/11/2022,Product,Business Analyst,M028,73,53,6,26,No,12,Failed
+E00621,5/14/2023,Finance,Financial Analyst,M011,42,78,8,13,Yes,13,Passed
+E00622,11/11/2023,Finance,Accounting Associate,M016,72,61,7,14,No,0,Failed
+E00623,7/28/2023,Product,Product Analyst,M019,36,62,12,21,No,12,Resigned
+E00624,4/14/2022,Sales,Sales Analyst,M027,85,52,2,20,Yes,8,Resigned
+E00625,7/9/2022,Engineering,QA Analyst,M015,48,83,3,23,Yes,10,Resigned
+E00626,1/17/2023,Data Analytics,Data Analyst,M022,65,56,7,19,No,2,Resigned
+E00627,1/16/2022,Engineering,DevOps Associate,M002,77,73,5,17,Yes,4,Failed
+E00628,3/29/2023,Risk & Compliance,Risk Associate,M015,54,67,7,4,No,0,Passed
+E00629,2/10/2023,Engineering,QA Analyst,M022,82,73,1,13,Yes,7,Failed
+E00630,2/20/2023,Data Analytics,BI Analyst,M019,35,87,3,5,No,3,Passed
+E00631,2/15/2022,Engineering,QA Analyst,M028,79,65,11,8,Yes,9,Resigned
+E00632,6/22/2022,Sales,Sales Development Rep,M020,93,55,7,3,No,14,Passed
+E00633,4/4/2023,Customer Support,Customer Success Associate,M006,76,93,4,3,Yes,6,Failed
+E00634,1/24/2023,Risk & Compliance,Compliance Analyst,M008,98,58,5,21,No,2,Resigned
+E00635,1/14/2022,Engineering,DevOps Associate,M003,38,83,11,11,Yes,5,Resigned
+E00636,11/7/2022,Finance,Financial Analyst,M017,52,48,12,25,Yes,13,Passed
+E00637,4/28/2022,Data Analytics,Data Analyst,M015,36,92,4,23,Yes,7,Passed
+E00638,9/6/2023,Product,Associate Product Manager,M026,99,50,2,1,No,7,Resigned
+E00639,2/26/2022,Customer Support,Technical Support Rep,M011,57,50,8,20,No,7,Resigned
+E00640,10/11/2022,Product,Product Analyst,M025,31,54,1,19,Yes,9,Passed
+E00641,1/2/2022,Engineering,DevOps Associate,M028,38,40,6,24,No,10,Failed
+E00642,9/2/2022,Product,Business Analyst,M030,49,92,6,5,No,10,Passed
+E00643,11/21/2022,Sales,Sales Development Rep,M020,49,40,2,29,Yes,7,Resigned
+E00644,12/30/2023,Risk & Compliance,Compliance Analyst,M019,65,53,0,2,Yes,4,Failed
+E00645,8/7/2022,Risk & Compliance,Risk Associate,M001,59,70,4,24,Yes,15,Failed
+E00646,7/11/2023,Risk & Compliance,Risk Associate,M021,41,72,9,27,No,3,Failed
+E00647,9/22/2023,Finance,FP&A Analyst,M004,31,78,1,14,No,6,Failed
+E00648,10/30/2023,Customer Support,Technical Support Rep,M019,68,42,1,26,No,15,Passed
+E00649,11/5/2022,Data Analytics,Reporting Analyst,M015,45,56,11,8,No,8,Passed
+E00650,1/24/2022,Engineering,Junior Software Engineer,M018,77,43,12,21,No,9,Failed
+E00651,8/22/2022,Risk & Compliance,Risk Associate,M026,92,77,12,3,Yes,10,Resigned
+E00652,3/23/2022,Sales,Sales Analyst,M002,70,72,4,28,Yes,14,Failed
+E00653,2/12/2022,Data Analytics,Data Analyst,M025,61,83,4,8,No,1,Resigned
+E00654,8/13/2023,Product,Business Analyst,M030,92,97,4,4,Yes,14,Passed
+E00655,9/8/2022,Product,Business Analyst,M029,70,92,5,25,No,5,Failed
+E00656,11/9/2023,Data Analytics,Reporting Analyst,M004,97,71,6,6,Yes,11,Passed
+E00657,1/18/2022,Customer Support,Technical Support Rep,M020,56,42,8,18,Yes,9,Resigned
+E00658,10/6/2023,Risk & Compliance,Compliance Analyst,M003,71,55,4,13,No,1,Failed
+E00659,1/23/2022,Finance,Financial Analyst,M014,39,79,0,17,Yes,5,Resigned
+E00660,3/3/2022,Product,Product Analyst,M017,59,46,6,12,Yes,0,Failed
+E00661,5/10/2023,Customer Support,Support Specialist,M024,100,64,7,1,Yes,3,Failed
+E00662,4/29/2022,Risk & Compliance,Risk Associate,M004,51,55,5,15,Yes,13,Resigned
+E00663,10/12/2022,Risk & Compliance,AML Analyst,M025,46,76,0,29,Yes,0,Resigned
+E00664,7/17/2023,Engineering,DevOps Associate,M004,49,84,3,12,No,13,Failed
+E00665,8/8/2022,Risk & Compliance,Risk Associate,M004,77,60,10,3,Yes,4,Passed
+E00666,6/24/2022,Customer Support,Technical Support Rep,M006,60,93,6,5,Yes,14,Passed
+E00667,3/16/2022,Customer Support,Technical Support Rep,M001,39,64,8,3,Yes,13,Passed
+E00668,10/25/2023,Customer Support,Support Specialist,M003,81,77,8,12,Yes,0,Failed
+E00669,7/20/2022,Product,Associate Product Manager,M029,76,77,5,1,No,3,Passed
+E00670,9/10/2022,Product,Product Analyst,M018,51,88,3,8,Yes,0,Resigned
+E00671,5/15/2022,Engineering,QA Analyst,M016,53,46,1,6,No,14,Resigned
+E00672,9/2/2023,Data Analytics,Reporting Analyst,M020,35,89,5,23,No,7,Passed
+E00673,11/13/2023,Engineering,Junior Software Engineer,M020,96,85,10,10,Yes,3,Passed
+E00674,5/13/2022,Risk & Compliance,Compliance Analyst,M015,96,70,3,21,No,2,Failed
+E00675,3/15/2023,Sales,Sales Development Rep,M030,77,83,4,5,Yes,15,Resigned
+E00676,4/10/2023,Product,Product Analyst,M012,84,73,9,17,Yes,2,Passed
+E00677,3/16/2023,Risk & Compliance,Risk Associate,M012,96,48,10,18,Yes,5,Passed
+E00678,12/7/2022,Engineering,Junior Software Engineer,M027,84,46,7,18,Yes,0,Passed
+E00679,3/18/2022,Engineering,QA Analyst,M027,48,93,7,20,No,12,Failed
+E00680,2/21/2023,Risk & Compliance,AML Analyst,M005,38,85,12,3,Yes,8,Resigned
+E00681,9/8/2022,Product,Associate Product Manager,M008,42,62,9,24,No,1,Passed
+E00682,6/18/2022,Data Analytics,BI Analyst,M019,100,40,9,5,No,7,Failed
+E00683,12/10/2023,Finance,Accounting Associate,M024,66,55,4,19,Yes,2,Failed
+E00684,8/3/2022,Data Analytics,BI Analyst,M017,70,62,1,12,No,2,Resigned
+E00685,3/13/2022,Engineering,Junior Software Engineer,M008,69,90,0,23,No,14,Resigned
+E00686,4/29/2022,Customer Support,Support Specialist,M023,52,68,6,28,No,7,Failed
+E00687,1/21/2023,Risk & Compliance,Compliance Analyst,M019,81,49,11,28,No,15,Failed
+E00688,12/15/2022,Risk & Compliance,Compliance Analyst,M026,69,78,5,5,Yes,6,Resigned
+E00689,3/25/2023,Finance,FP&A Analyst,M030,46,44,4,30,No,0,Failed
+E00690,3/3/2022,Customer Support,Customer Success Associate,M016,78,75,8,16,No,8,Resigned
+E00691,5/21/2022,Product,Product Analyst,M011,51,83,2,5,No,10,Failed
+E00692,3/5/2023,Engineering,Junior Software Engineer,M020,30,67,3,15,No,4,Passed
+E00693,9/25/2023,Risk & Compliance,AML Analyst,M009,74,89,0,17,No,2,Failed
+E00694,11/30/2023,Finance,FP&A Analyst,M023,83,70,10,7,No,13,Failed
+E00695,9/12/2022,Risk & Compliance,Compliance Analyst,M007,88,52,0,28,No,12,Failed
+E00696,12/13/2022,Product,Product Analyst,M002,41,66,5,12,No,15,Passed
+E00697,6/21/2022,Engineering,QA Analyst,M026,61,84,8,21,No,12,Passed
+E00698,4/20/2023,Customer Support,Support Specialist,M003,45,89,4,26,Yes,9,Failed
+E00699,8/3/2022,Customer Support,Technical Support Rep,M019,93,95,10,11,Yes,5,Passed
+E00700,8/13/2022,Sales,Sales Development Rep,M010,84,63,2,23,No,12,Resigned
+E00701,5/24/2022,Risk & Compliance,Risk Associate,M024,96,88,7,10,Yes,14,Passed
+E00702,5/14/2022,Risk & Compliance,AML Analyst,M027,72,48,3,15,Yes,15,Resigned
+E00703,1/27/2023,Product,Business Analyst,M002,65,63,10,12,Yes,3,Resigned
+E00704,10/5/2022,Product,Product Analyst,M011,67,44,10,13,Yes,4,Resigned
+E00705,4/2/2023,Customer Support,Support Specialist,M003,39,68,10,11,Yes,10,Failed
+E00706,3/24/2023,Customer Support,Technical Support Rep,M022,79,54,0,17,Yes,0,Failed
+E00707,11/26/2023,Data Analytics,Data Analyst,M023,90,56,5,17,No,11,Passed
+E00708,10/31/2023,Finance,Financial Analyst,M011,47,86,11,15,No,12,Failed
+E00709,8/10/2023,Risk & Compliance,Risk Associate,M003,99,59,2,11,Yes,12,Failed
+E00710,2/12/2022,Finance,Accounting Associate,M009,93,89,4,26,No,14,Failed
+E00711,7/4/2022,Risk & Compliance,AML Analyst,M006,80,40,12,4,No,5,Passed
+E00712,11/17/2023,Product,Associate Product Manager,M015,96,99,8,10,Yes,2,Resigned
+E00713,7/12/2023,Finance,FP&A Analyst,M014,57,89,6,8,Yes,5,Passed
+E00714,8/5/2022,Product,Product Analyst,M017,58,69,12,15,Yes,8,Failed
+E00715,5/26/2023,Customer Support,Technical Support Rep,M021,62,72,7,12,Yes,9,Failed
+E00716,6/13/2022,Sales,Sales Analyst,M030,79,64,9,5,Yes,4,Passed
+E00717,12/9/2023,Data Analytics,Reporting Analyst,M026,91,67,12,22,No,6,Failed
+E00718,1/13/2023,Product,Product Analyst,M024,32,46,6,9,Yes,13,Failed
+E00719,2/26/2023,Risk & Compliance,Compliance Analyst,M023,91,47,11,30,No,1,Failed
+E00720,8/8/2023,Customer Support,Customer Success Associate,M021,94,88,7,11,No,6,Resigned
+E00721,5/4/2022,Customer Support,Technical Support Rep,M023,95,65,0,4,Yes,14,Failed
+E00722,1/19/2022,Data Analytics,Data Analyst,M010,90,61,0,20,No,5,Resigned
+E00723,6/17/2022,Engineering,DevOps Associate,M023,91,52,7,8,No,14,Resigned
+E00724,8/27/2023,Engineering,Junior Software Engineer,M016,66,91,6,5,Yes,6,Passed
+E00725,10/24/2023,Customer Support,Support Specialist,M026,56,80,1,22,No,7,Failed
+E00726,4/3/2022,Product,Product Analyst,M007,97,96,7,16,Yes,0,Passed
+E00727,1/9/2022,Sales,Sales Analyst,M020,89,59,11,24,No,5,Failed
+E00728,9/15/2023,Customer Support,Customer Success Associate,M007,52,100,5,22,No,8,Passed
+E00729,8/23/2023,Data Analytics,Data Analyst,M020,84,59,12,17,Yes,5,Failed
+E00730,7/1/2023,Product,Associate Product Manager,M026,74,66,3,25,Yes,15,Failed
+E00731,6/21/2023,Product,Associate Product Manager,M019,60,53,10,25,Yes,8,Passed
+E00732,1/24/2023,Customer Support,Customer Success Associate,M028,64,61,0,26,Yes,6,Passed
+E00733,6/11/2023,Product,Business Analyst,M009,94,74,8,14,Yes,1,Passed
+E00734,11/6/2022,Product,Product Analyst,M011,50,53,7,20,Yes,15,Resigned
+E00735,7/12/2022,Finance,Financial Analyst,M020,37,42,6,20,Yes,9,Resigned
+E00736,7/16/2023,Data Analytics,Data Analyst,M005,32,45,6,16,Yes,13,Resigned
+E00737,11/24/2022,Customer Support,Support Specialist,M023,85,52,4,15,Yes,2,Passed
+E00738,10/21/2022,Risk & Compliance,Compliance Analyst,M008,72,47,1,10,Yes,15,Passed
+E00739,7/17/2023,Product,Product Analyst,M026,96,72,9,5,No,3,Passed
+E00740,11/15/2022,Data Analytics,Data Analyst,M001,53,55,12,16,No,8,Resigned
+E00741,9/27/2022,Finance,Accounting Associate,M011,90,63,9,15,Yes,10,Failed
+E00742,1/27/2023,Data Analytics,Data Analyst,M014,93,80,9,9,Yes,9,Passed
+E00743,8/15/2022,Product,Product Analyst,M029,43,81,2,20,No,7,Passed
+E00744,4/11/2022,Data Analytics,BI Analyst,M011,72,62,10,15,Yes,8,Failed
+E00745,9/16/2023,Finance,Financial Analyst,M008,67,49,6,3,No,4,Resigned
+E00746,8/21/2022,Data Analytics,Reporting Analyst,M005,33,69,6,18,Yes,12,Resigned
+E00747,4/17/2023,Engineering,DevOps Associate,M027,81,88,12,8,Yes,13,Passed
+E00748,7/21/2023,Risk & Compliance,Risk Associate,M006,41,74,4,13,Yes,9,Resigned
+E00749,1/29/2022,Engineering,Junior Software Engineer,M014,41,49,4,21,Yes,3,Resigned
+E00750,8/28/2023,Risk & Compliance,Risk Associate,M012,100,48,3,11,Yes,13,Passed
+E00751,3/10/2022,Customer Support,Customer Success Associate,M029,74,46,3,4,No,5,Failed
+E00752,5/28/2023,Customer Support,Support Specialist,M004,43,87,7,18,No,0,Resigned
+E00753,10/23/2023,Product,Business Analyst,M020,45,44,8,25,No,12,Resigned
+E00754,11/29/2023,Sales,Sales Analyst,M010,45,100,4,18,No,10,Passed
+E00755,4/3/2022,Finance,Financial Analyst,M014,44,79,9,18,Yes,14,Passed
+E00756,8/26/2022,Risk & Compliance,Compliance Analyst,M013,41,57,5,8,Yes,6,Resigned
+E00757,6/26/2023,Finance,FP&A Analyst,M011,100,77,3,17,Yes,7,Passed
+E00758,5/12/2022,Customer Support,Customer Success Associate,M026,63,98,1,23,Yes,2,Resigned
+E00759,1/4/2022,Product,Associate Product Manager,M028,43,69,9,30,No,15,Resigned
+E00760,7/9/2022,Product,Business Analyst,M001,60,80,4,5,Yes,10,Failed
+E00761,7/7/2023,Risk & Compliance,Compliance Analyst,M006,57,90,11,28,No,3,Resigned
+E00762,1/7/2023,Data Analytics,BI Analyst,M010,100,55,0,4,No,13,Failed
+E00763,3/21/2022,Risk & Compliance,Compliance Analyst,M029,66,87,1,12,No,8,Resigned
+E00764,10/6/2022,Engineering,DevOps Associate,M020,60,46,6,7,No,13,Failed
+E00765,9/8/2022,Data Analytics,BI Analyst,M005,34,72,0,26,Yes,15,Resigned
+E00766,7/18/2022,Customer Support,Support Specialist,M026,35,93,9,29,Yes,7,Failed
+E00767,6/1/2023,Sales,Sales Analyst,M018,41,41,0,17,No,10,Passed
+E00768,8/24/2022,Customer Support,Technical Support Rep,M010,71,54,0,29,Yes,5,Failed
+E00769,12/23/2022,Product,Product Analyst,M004,77,56,11,19,Yes,0,Resigned
+E00770,9/3/2023,Product,Associate Product Manager,M023,60,59,10,22,No,4,Resigned
+E00771,4/6/2023,Risk & Compliance,AML Analyst,M005,84,98,2,1,Yes,11,Resigned
+E00772,3/18/2023,Data Analytics,Data Analyst,M003,77,40,10,27,No,6,Failed
+E00773,6/4/2022,Data Analytics,Reporting Analyst,M009,41,52,9,13,No,1,Resigned
+E00774,11/21/2022,Customer Support,Customer Success Associate,M012,60,50,11,26,Yes,10,Failed
+E00775,12/25/2022,Customer Support,Customer Success Associate,M014,72,47,12,16,No,9,Failed
+E00776,2/10/2022,Customer Support,Customer Success Associate,M011,45,52,7,25,No,13,Resigned
+E00777,10/27/2023,Customer Support,Customer Success Associate,M030,46,91,8,16,No,14,Failed
+E00778,4/21/2022,Sales,Sales Development Rep,M021,38,76,11,1,Yes,6,Passed
+E00779,5/21/2023,Product,Associate Product Manager,M024,36,79,11,14,Yes,15,Failed
+E00780,6/8/2023,Product,Associate Product Manager,M024,99,87,3,19,No,13,Passed
+E00781,11/16/2023,Risk & Compliance,Risk Associate,M014,70,42,0,3,No,2,Failed
+E00782,3/13/2023,Customer Support,Customer Success Associate,M002,78,73,1,28,No,2,Resigned
+E00783,9/4/2022,Customer Support,Technical Support Rep,M008,85,54,3,30,Yes,10,Passed
+E00784,2/21/2022,Finance,Financial Analyst,M011,41,76,12,29,Yes,12,Failed
+E00785,6/30/2022,Sales,Sales Development Rep,M015,51,79,4,20,Yes,1,Passed
+E00786,8/18/2023,Engineering,Junior Software Engineer,M015,77,93,3,22,No,9,Resigned
+E00787,2/12/2022,Finance,FP&A Analyst,M012,80,47,5,9,No,5,Failed
+E00788,10/15/2023,Customer Support,Customer Success Associate,M003,74,60,9,20,No,3,Resigned
+E00789,1/22/2023,Product,Associate Product Manager,M011,79,86,0,13,No,5,Resigned
+E00790,6/1/2023,Risk & Compliance,Compliance Analyst,M002,93,77,5,29,No,4,Failed
+E00791,12/31/2022,Data Analytics,Data Analyst,M002,33,47,7,21,No,11,Failed
+E00792,5/2/2023,Finance,Financial Analyst,M006,64,72,6,23,Yes,7,Passed
+E00793,9/7/2023,Product,Business Analyst,M022,43,100,3,28,Yes,0,Failed
+E00794,2/3/2022,Product,Product Analyst,M011,30,48,11,1,Yes,13,Resigned
+E00795,3/1/2023,Customer Support,Customer Success Associate,M020,38,75,7,24,Yes,2,Passed
+E00796,12/22/2023,Engineering,Junior Software Engineer,M016,73,47,1,27,No,13,Resigned
+E00797,9/23/2023,Data Analytics,Data Analyst,M023,83,66,4,16,No,15,Failed
+E00798,4/25/2023,Sales,Sales Development Rep,M013,31,46,4,28,Yes,1,Failed
+E00799,7/21/2022,Data Analytics,BI Analyst,M018,93,97,10,14,Yes,6,Passed
+E00800,12/4/2023,Finance,Accounting Associate,M015,46,78,9,6,No,1,Failed
+E00801,5/8/2023,Data Analytics,Data Analyst,M027,90,54,5,4,Yes,1,Resigned
+E00802,1/12/2022,Sales,Account Associate,M027,93,74,1,7,No,15,Resigned
+E00803,6/22/2023,Customer Support,Customer Success Associate,M002,67,95,8,24,Yes,5,Failed
+E00804,8/15/2023,Finance,Financial Analyst,M026,100,77,8,20,Yes,14,Resigned
+E00805,11/6/2023,Risk & Compliance,Risk Associate,M026,57,42,9,2,No,7,Passed
+E00806,12/22/2023,Finance,FP&A Analyst,M023,95,77,9,8,No,13,Passed
+E00807,9/9/2023,Data Analytics,BI Analyst,M008,57,69,11,14,Yes,7,Passed
+E00808,1/6/2022,Product,Product Analyst,M025,80,82,0,29,No,8,Passed
+E00809,2/25/2022,Product,Product Analyst,M030,88,92,0,6,Yes,0,Resigned
+E00810,8/15/2023,Engineering,QA Analyst,M023,76,40,8,3,Yes,9,Passed
+E00811,8/4/2022,Risk & Compliance,Compliance Analyst,M008,42,64,2,25,No,4,Failed
+E00812,10/13/2022,Finance,FP&A Analyst,M009,63,43,10,6,Yes,11,Passed
+E00813,11/6/2022,Engineering,Junior Software Engineer,M003,47,66,11,10,Yes,7,Failed
+E00814,1/31/2023,Finance,Accounting Associate,M028,83,86,4,28,Yes,6,Resigned
+E00815,9/3/2022,Engineering,QA Analyst,M005,48,61,10,19,Yes,6,Failed
+E00816,9/15/2023,Data Analytics,Data Analyst,M010,32,71,3,27,No,8,Resigned
+E00817,7/21/2022,Risk & Compliance,AML Analyst,M023,57,44,10,9,Yes,6,Passed
+E00818,5/3/2023,Product,Product Analyst,M014,86,40,12,13,No,2,Resigned
+E00819,1/9/2022,Product,Product Analyst,M024,85,65,6,1,No,0,Failed
+E00820,9/25/2023,Risk & Compliance,AML Analyst,M001,91,54,11,5,Yes,2,Passed
+E00821,6/9/2023,Data Analytics,Reporting Analyst,M008,99,52,6,27,No,12,Resigned
+E00822,7/5/2023,Customer Support,Customer Success Associate,M027,61,90,5,9,No,2,Failed
+E00823,1/23/2023,Risk & Compliance,AML Analyst,M008,33,99,3,20,No,3,Resigned
+E00824,12/10/2022,Risk & Compliance,AML Analyst,M022,80,75,10,22,Yes,5,Passed
+E00825,4/19/2023,Product,Business Analyst,M020,49,67,6,19,No,4,Failed
+E00826,9/17/2023,Finance,Accounting Associate,M007,50,52,1,14,Yes,14,Failed
+E00827,2/27/2022,Risk & Compliance,Compliance Analyst,M018,48,88,12,24,No,3,Resigned
+E00828,10/5/2022,Data Analytics,Reporting Analyst,M004,88,57,8,6,No,11,Resigned
+E00829,12/28/2022,Finance,FP&A Analyst,M030,96,41,11,12,Yes,15,Passed
+E00830,1/21/2023,Risk & Compliance,AML Analyst,M025,44,57,2,4,No,5,Failed
+E00831,8/25/2023,Risk & Compliance,Compliance Analyst,M004,32,72,1,27,No,11,Resigned
+E00832,8/27/2022,Sales,Sales Development Rep,M029,72,84,8,3,No,7,Failed
+E00833,4/27/2022,Customer Support,Technical Support Rep,M017,31,88,0,14,Yes,11,Resigned
+E00834,4/4/2023,Data Analytics,Reporting Analyst,M018,40,83,7,23,Yes,6,Passed
+E00835,9/9/2022,Customer Support,Technical Support Rep,M010,71,55,1,4,No,14,Passed
+E00836,1/28/2022,Product,Business Analyst,M021,48,94,10,26,Yes,9,Failed
+E00837,4/22/2022,Sales,Account Associate,M029,76,88,1,21,No,12,Resigned
+E00838,3/6/2022,Risk & Compliance,Compliance Analyst,M011,100,71,2,10,No,7,Resigned
+E00839,6/19/2022,Data Analytics,BI Analyst,M018,58,96,9,13,No,13,Failed
+E00840,7/9/2023,Data Analytics,Reporting Analyst,M010,85,48,10,1,No,14,Failed
+E00841,2/11/2023,Sales,Account Associate,M024,60,75,9,5,Yes,6,Failed
+E00842,6/14/2022,Data Analytics,Data Analyst,M019,38,44,0,22,Yes,7,Resigned
+E00843,11/28/2022,Risk & Compliance,Risk Associate,M007,51,59,10,19,Yes,13,Resigned
+E00844,2/21/2022,Product,Product Analyst,M005,53,84,2,26,Yes,0,Resigned
+E00845,2/1/2023,Finance,Financial Analyst,M015,34,44,2,11,No,5,Failed
+E00846,12/4/2022,Product,Business Analyst,M016,48,44,1,9,No,0,Failed
+E00847,8/11/2023,Finance,Financial Analyst,M007,45,82,11,17,No,13,Failed
+E00848,6/7/2023,Engineering,Junior Software Engineer,M017,72,70,0,25,No,2,Failed
+E00849,5/21/2023,Finance,Accounting Associate,M003,58,61,7,10,Yes,5,Passed
+E00850,7/29/2022,Customer Support,Support Specialist,M019,75,57,6,6,No,6,Failed
+E00851,7/23/2022,Product,Product Analyst,M006,97,56,3,15,Yes,11,Failed
+E00852,1/3/2022,Engineering,DevOps Associate,M022,62,70,3,10,No,7,Resigned
+E00853,11/19/2022,Risk & Compliance,Risk Associate,M017,80,70,5,8,No,15,Resigned
+E00854,11/20/2022,Sales,Sales Development Rep,M026,40,86,9,4,Yes,12,Passed
+E00855,4/20/2023,Data Analytics,BI Analyst,M025,68,76,10,23,Yes,11,Passed
+E00856,12/3/2022,Risk & Compliance,Risk Associate,M021,71,78,12,8,No,12,Failed
+E00857,12/9/2023,Customer Support,Support Specialist,M004,91,52,2,22,No,14,Resigned
+E00858,11/15/2022,Product,Associate Product Manager,M020,71,64,0,23,Yes,10,Passed
+E00859,3/17/2022,Product,Associate Product Manager,M025,58,78,7,19,No,11,Failed
+E00860,7/30/2022,Customer Support,Technical Support Rep,M024,35,64,8,7,No,12,Passed
+E00861,6/2/2023,Sales,Account Associate,M021,48,80,2,18,Yes,13,Failed
+E00862,4/16/2023,Finance,Accounting Associate,M003,69,73,12,15,Yes,2,Passed
+E00863,1/1/2023,Customer Support,Customer Success Associate,M009,42,74,3,13,Yes,10,Failed
+E00864,1/17/2022,Data Analytics,Data Analyst,M020,77,58,11,4,No,6,Failed
+E00865,3/30/2022,Data Analytics,Data Analyst,M015,63,87,8,14,No,2,Passed
+E00866,10/29/2022,Finance,Financial Analyst,M024,49,84,10,12,No,7,Passed
+E00867,7/14/2023,Finance,Accounting Associate,M017,47,65,9,19,Yes,9,Resigned
+E00868,11/25/2022,Engineering,Junior Software Engineer,M021,38,77,1,3,No,11,Failed
+E00869,1/12/2023,Engineering,DevOps Associate,M007,35,73,5,6,No,14,Failed
+E00870,7/8/2022,Customer Support,Customer Success Associate,M027,56,65,10,25,Yes,13,Passed
+E00871,2/7/2022,Customer Support,Support Specialist,M028,66,85,12,6,No,14,Resigned
+E00872,10/3/2022,Product,Product Analyst,M007,60,44,12,16,No,3,Resigned
+E00873,3/7/2023,Customer Support,Technical Support Rep,M020,43,98,0,22,No,11,Failed
+E00874,4/17/2023,Engineering,DevOps Associate,M030,69,47,11,13,Yes,15,Failed
+E00875,10/20/2023,Customer Support,Support Specialist,M025,88,58,2,17,Yes,12,Failed
+E00876,12/23/2022,Engineering,DevOps Associate,M006,69,51,7,20,No,13,Failed
+E00877,10/2/2022,Engineering,QA Analyst,M014,55,64,10,29,No,1,Resigned
+E00878,1/22/2022,Product,Associate Product Manager,M002,92,70,4,11,No,4,Failed
+E00879,4/19/2022,Product,Associate Product Manager,M016,53,62,8,21,No,0,Passed
+E00880,6/4/2022,Product,Associate Product Manager,M023,50,47,0,28,Yes,2,Resigned
+E00881,3/15/2022,Engineering,DevOps Associate,M023,65,77,4,13,No,0,Resigned
+E00882,8/5/2022,Finance,Accounting Associate,M005,85,83,4,8,Yes,5,Failed
+E00883,4/18/2023,Data Analytics,BI Analyst,M013,51,59,10,3,Yes,0,Failed
+E00884,3/4/2022,Data Analytics,Data Analyst,M001,60,78,9,23,Yes,8,Passed
+E00885,11/6/2023,Finance,Accounting Associate,M018,86,49,9,28,No,10,Failed
+E00886,6/4/2022,Risk & Compliance,Risk Associate,M018,93,88,0,18,Yes,9,Resigned
+E00887,7/19/2023,Risk & Compliance,Risk Associate,M016,48,75,2,19,Yes,9,Failed
+E00888,9/30/2023,Risk & Compliance,AML Analyst,M020,53,87,3,27,Yes,10,Failed
+E00889,7/11/2023,Customer Support,Customer Success Associate,M028,34,62,0,3,No,12,Failed
+E00890,12/19/2022,Data Analytics,BI Analyst,M011,33,85,2,2,No,15,Failed
+E00891,2/22/2023,Data Analytics,Data Analyst,M018,42,69,7,23,No,5,Passed
+E00892,1/13/2023,Customer Support,Technical Support Rep,M028,69,65,9,26,Yes,11,Resigned
+E00893,3/3/2023,Product,Associate Product Manager,M015,93,62,4,4,No,14,Failed
+E00894,9/25/2023,Risk & Compliance,Compliance Analyst,M019,69,99,12,9,No,10,Passed
+E00895,3/16/2022,Risk & Compliance,AML Analyst,M023,56,48,9,19,Yes,0,Resigned
+E00896,5/20/2022,Engineering,Junior Software Engineer,M003,95,63,1,12,No,10,Passed
+E00897,2/24/2023,Finance,Accounting Associate,M023,98,55,3,17,No,15,Failed
+E00898,1/28/2023,Finance,Accounting Associate,M017,99,55,3,21,No,8,Passed
+E00899,3/20/2022,Engineering,DevOps Associate,M016,81,87,10,19,Yes,14,Passed
+E00900,12/2/2023,Product,Associate Product Manager,M025,60,79,2,3,Yes,8,Passed
+E00901,1/4/2022,Data Analytics,BI Analyst,M002,96,61,8,23,Yes,14,Passed
+E00902,6/9/2023,Product,Business Analyst,M025,43,93,2,16,No,11,Failed
+E00903,6/21/2022,Sales,Account Associate,M008,34,66,11,3,Yes,9,Passed
+E00904,4/28/2023,Risk & Compliance,Risk Associate,M002,50,58,10,6,Yes,3,Failed
+E00905,1/12/2022,Risk & Compliance,AML Analyst,M002,39,96,7,20,Yes,15,Passed
+E00906,4/23/2023,Data Analytics,Data Analyst,M028,65,81,8,23,Yes,5,Passed
+E00907,6/17/2022,Engineering,DevOps Associate,M013,56,83,12,1,No,5,Resigned
+E00908,11/18/2023,Engineering,QA Analyst,M006,77,54,2,19,Yes,11,Failed
+E00909,11/13/2022,Data Analytics,Reporting Analyst,M028,33,100,4,29,Yes,12,Resigned
+E00910,7/15/2023,Risk & Compliance,Compliance Analyst,M012,55,49,9,29,Yes,10,Failed
+E00911,1/12/2023,Sales,Account Associate,M004,65,93,2,14,No,4,Passed
+E00912,9/3/2023,Sales,Sales Development Rep,M025,93,91,8,10,No,13,Resigned
+E00913,7/18/2022,Risk & Compliance,Compliance Analyst,M025,73,88,12,3,No,13,Resigned
+E00914,6/26/2022,Product,Associate Product Manager,M007,68,51,8,25,Yes,6,Resigned
+E00915,6/5/2022,Finance,Financial Analyst,M009,83,60,1,23,No,6,Failed
+E00916,5/11/2022,Finance,FP&A Analyst,M016,54,42,11,26,No,14,Resigned
+E00917,8/15/2022,Finance,FP&A Analyst,M014,55,46,1,2,Yes,11,Failed
+E00918,2/8/2023,Product,Business Analyst,M002,70,95,4,15,Yes,5,Passed
+E00919,5/14/2022,Customer Support,Support Specialist,M022,30,71,4,18,No,6,Resigned
+E00920,12/4/2023,Risk & Compliance,Risk Associate,M004,30,87,8,24,Yes,6,Resigned
+E00921,2/5/2023,Risk & Compliance,AML Analyst,M013,46,100,12,13,Yes,7,Resigned
+E00922,4/12/2022,Sales,Sales Development Rep,M024,31,90,5,9,Yes,6,Failed
+E00923,1/6/2023,Finance,Accounting Associate,M019,97,87,0,26,No,3,Failed
+E00924,12/15/2023,Risk & Compliance,Risk Associate,M010,49,45,5,15,No,9,Failed
+E00925,10/5/2022,Customer Support,Customer Success Associate,M015,64,47,2,26,No,9,Failed
+E00926,6/3/2023,Risk & Compliance,Risk Associate,M003,81,93,10,4,Yes,12,Passed
+E00927,1/19/2023,Product,Associate Product Manager,M017,95,57,6,9,No,4,Passed
+E00928,5/4/2023,Finance,Financial Analyst,M022,73,47,4,12,Yes,13,Failed
+E00929,12/18/2023,Customer Support,Customer Success Associate,M024,71,91,2,6,Yes,10,Resigned
+E00930,12/25/2023,Data Analytics,Reporting Analyst,M004,30,42,4,7,Yes,12,Passed
+E00931,9/5/2022,Engineering,DevOps Associate,M030,47,87,9,16,Yes,13,Passed
+E00932,8/17/2023,Sales,Sales Analyst,M025,64,85,9,10,Yes,3,Passed
+E00933,6/10/2022,Data Analytics,Reporting Analyst,M014,63,78,8,26,Yes,6,Resigned
+E00934,9/16/2022,Customer Support,Technical Support Rep,M013,33,77,11,27,No,4,Failed
+E00935,10/27/2023,Product,Business Analyst,M021,35,54,2,25,No,0,Failed
+E00936,7/28/2022,Product,Associate Product Manager,M011,34,74,2,6,No,11,Passed
+E00937,7/22/2023,Data Analytics,Data Analyst,M008,86,57,0,1,No,9,Resigned
+E00938,10/31/2022,Engineering,QA Analyst,M013,65,40,2,23,Yes,1,Passed
+E00939,3/14/2023,Data Analytics,Data Analyst,M002,35,66,12,20,No,1,Failed
+E00940,7/25/2023,Product,Product Analyst,M026,98,72,12,23,Yes,10,Failed
+E00941,12/5/2022,Risk & Compliance,AML Analyst,M018,95,54,6,20,No,9,Failed
+E00942,2/4/2023,Finance,FP&A Analyst,M017,51,75,3,9,No,1,Resigned
+E00943,9/29/2022,Engineering,DevOps Associate,M014,97,93,1,8,No,9,Resigned
+E00944,8/23/2022,Customer Support,Technical Support Rep,M022,37,76,6,5,No,14,Passed
+E00945,12/9/2023,Product,Product Analyst,M020,86,41,8,28,Yes,12,Passed
+E00946,7/17/2022,Product,Business Analyst,M002,82,56,7,8,No,1,Passed
+E00947,7/4/2023,Engineering,QA Analyst,M018,79,72,7,11,Yes,9,Resigned
+E00948,9/19/2023,Engineering,Junior Software Engineer,M019,35,97,4,25,No,8,Failed
+E00949,9/6/2023,Product,Product Analyst,M027,83,41,0,28,Yes,10,Resigned
+E00950,10/24/2022,Customer Support,Customer Success Associate,M026,77,41,3,21,No,14,Failed
+E00951,5/4/2022,Customer Support,Support Specialist,M013,72,83,1,7,No,2,Passed
+E00952,11/13/2023,Sales,Sales Development Rep,M011,88,94,10,8,Yes,2,Passed
+E00953,4/20/2022,Engineering,Junior Software Engineer,M024,85,57,3,1,Yes,10,Passed
+E00954,2/8/2023,Customer Support,Support Specialist,M011,75,71,3,8,Yes,4,Resigned
+E00955,1/10/2022,Engineering,QA Analyst,M028,70,75,3,2,No,15,Failed
+E00956,7/17/2023,Customer Support,Customer Success Associate,M020,87,53,6,24,No,13,Passed
+E00957,9/12/2023,Customer Support,Support Specialist,M001,70,48,7,8,Yes,10,Failed
+E00958,5/10/2023,Risk & Compliance,AML Analyst,M015,49,89,4,17,Yes,0,Resigned
+E00959,6/12/2023,Engineering,QA Analyst,M020,58,87,0,20,No,10,Passed
+E00960,1/22/2023,Finance,Financial Analyst,M020,87,75,0,19,No,12,Failed
+E00961,8/11/2023,Product,Business Analyst,M006,69,64,8,1,No,15,Failed
+E00962,4/12/2023,Data Analytics,Reporting Analyst,M012,74,87,2,23,Yes,13,Resigned
+E00963,1/14/2022,Product,Product Analyst,M001,64,95,12,21,Yes,2,Passed
+E00964,2/26/2022,Data Analytics,Data Analyst,M001,96,42,8,20,Yes,13,Resigned
+E00965,11/19/2023,Engineering,DevOps Associate,M027,97,78,3,6,No,10,Passed
+E00966,11/16/2023,Risk & Compliance,AML Analyst,M025,52,96,2,25,No,3,Failed
+E00967,11/19/2022,Customer Support,Technical Support Rep,M011,75,56,0,27,No,3,Resigned
+E00968,9/26/2022,Customer Support,Customer Success Associate,M023,61,91,11,18,Yes,5,Passed
+E00969,8/5/2022,Customer Support,Technical Support Rep,M025,63,81,11,28,Yes,3,Passed
+E00970,9/30/2023,Finance,FP&A Analyst,M006,82,85,11,22,No,5,Resigned
+E00971,1/17/2023,Finance,Accounting Associate,M011,65,82,8,2,Yes,9,Passed
+E00972,1/19/2022,Data Analytics,Reporting Analyst,M020,52,58,1,21,Yes,10,Resigned
+E00973,12/25/2023,Engineering,QA Analyst,M002,36,73,11,15,No,7,Failed
+E00974,3/15/2023,Data Analytics,BI Analyst,M006,95,48,7,10,Yes,15,Resigned
+E00975,11/8/2023,Risk & Compliance,Risk Associate,M017,67,73,8,17,No,13,Resigned
+E00976,11/27/2023,Product,Business Analyst,M001,89,51,0,30,No,8,Resigned
+E00977,3/15/2022,Customer Support,Customer Success Associate,M005,99,64,0,21,No,12,Resigned
+E00978,9/29/2023,Engineering,Junior Software Engineer,M009,81,83,7,8,Yes,6,Passed
+E00979,7/24/2022,Risk & Compliance,AML Analyst,M028,94,65,7,17,Yes,5,Failed
+E00980,3/15/2023,Customer Support,Customer Success Associate,M014,48,49,8,24,No,6,Failed
+E00981,7/17/2023,Finance,Accounting Associate,M013,59,77,1,26,No,1,Passed
+E00982,7/23/2022,Customer Support,Support Specialist,M027,67,86,12,5,No,6,Failed
+E00983,11/3/2023,Product,Product Analyst,M008,77,51,12,20,Yes,8,Resigned
+E00984,5/9/2023,Data Analytics,Reporting Analyst,M030,84,94,4,15,Yes,15,Failed
+E00985,12/1/2023,Engineering,QA Analyst,M002,54,95,5,28,No,9,Resigned
+E00986,1/27/2022,Risk & Compliance,Risk Associate,M007,55,69,6,18,No,3,Failed
+E00987,8/10/2022,Finance,Accounting Associate,M028,65,92,7,5,No,11,Resigned
+E00988,5/20/2023,Sales,Sales Analyst,M019,50,91,2,13,No,7,Failed
+E00989,5/20/2023,Customer Support,Support Specialist,M003,75,58,1,26,Yes,3,Passed
+E00990,10/5/2023,Customer Support,Technical Support Rep,M019,34,86,9,20,Yes,8,Passed
+E00991,8/30/2022,Sales,Sales Development Rep,M024,78,89,3,2,Yes,1,Passed
+E00992,4/29/2022,Finance,FP&A Analyst,M015,70,48,4,10,No,13,Resigned
+E00993,11/22/2023,Data Analytics,BI Analyst,M024,75,83,5,21,Yes,0,Passed
+E00994,7/15/2022,Finance,Financial Analyst,M021,73,72,2,5,Yes,15,Failed
+E00995,4/30/2022,Finance,FP&A Analyst,M024,66,65,7,18,Yes,11,Failed
+E00996,11/20/2023,Product,Business Analyst,M017,87,62,3,18,Yes,7,Resigned
+E00997,11/26/2022,Customer Support,Support Specialist,M026,45,52,10,15,Yes,15,Passed
+E00998,11/20/2023,Sales,Sales Analyst,M027,85,96,10,6,Yes,15,Passed
+E00999,5/18/2022,Risk & Compliance,Compliance Analyst,M010,34,73,3,4,Yes,3,Resigned
+E01000,2/13/2022,Customer Support,Support Specialist,M002,38,56,7,11,Yes,5,Resigned
